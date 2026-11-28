@@ -265,16 +265,17 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 <a reading, not a verdict: the floor + why it caps the whole profile>.
 
 ## Considered options
-- <the proposed move>
-- <one realistic alternative>
+- <the proposed move, with its one or two levers>
+- <a smaller start: one lever only (say which), or one realistic alternative>
 - Change nothing for now
-(Two or three options keep the first idea from framing the whole debate.)
+(Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-<the move>.
+Move: <the move>.
+Levers (one or two, to start with): <(a) ...; (b) ...>.
 
 ## Why
-<the reasoning - why this option over the others considered; the part the code can't carry>.
+<the reasoning - why this move, what each lever brings on its own and together; the part the code can't carry>.
 
 ## Consequences
 - Now: <what it costs or changes immediately - e.g. ~1h/week, a facilitator, a repo home for the ADRs>.
@@ -284,9 +285,10 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter)
+Chosen option (filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
-accepts it - then change Status to "Accepted / Trying". Suggest, never impose.
+accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
 If the team declines it, change Status to "Rejected" and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
@@ -303,7 +305,7 @@ remembers and can revisit it later - a memory, not a contract.
 This ADR does NOT break the tool's rule against scores, boards and KPIs: that rule is
 about the NUMBER (your level) - you never turn the measure into a target (Goodhart's trap:
 once a measure becomes a target, it stops measuring anything). The ADR measures
-NOTHING - it only traces a decision to act.
+NOTHING, and it must stay that way: it only traces a decision to act.
 So this is an EXPERIMENT-commitment, not a result-commitment: the team commits to
 TRYING it and REVIEWING on the date above - not to hitting a number or a deadline.
 If it doesn't help, adjust or drop it: that's learning, not failure. Never convert it
@@ -515,7 +517,7 @@ These levers come from the practitioner ebook *How to Reduce Your Daily Stress i
 - **Limit work-in-process**, cap how many things are in flight; finish before starting.
 
 **Knowledge & comprehension**
-- **ADRs** (*Architecture Decision Records*), despite the name, an ADR is not only for architecture: it fits **team and process decisions** too, on two grounds. Martin Fowler defines one as *"a short document that captures and explains a single decision relevant to a product or ecosystem"*, a scope of *a product or ecosystem*, not architecture alone; and the MADR template says it in its very name, *Markdown **Any** Decision Record*. The draft ADR this skill hands over uses **its own format**: Michael Nygard's original sections (*context, decision, consequences*) plus a *why*, an owner and a review date; from MADR it borrows only a short **considered options** section, two or three including "change nothing for now", because a single proposed solution anchors the debate (the **anchoring** bias, Tversky & Kahneman, 1974). One short file per significant decision; store with the code, searchable; open a window to challenge before it locks. **Rejected** is a normal outcome, not a failure: keep the record with its reason (statuses such as draft, accepted, rejected, deprecated, superseded, as Amélie Benoit's team uses them), so neither a newcomer nor an agent re-proposes an approach already set aside (Andrea Laforgia closed an AI-generated PR that did exactly that); declining is a choice too. An ADR documents a decision, it is not where the decision gets made: hold the discussion in a retro or a short meeting rather than in PR comments, which don't scale; and if no consensus comes, someone with the legitimacy to decide (a tech lead, or whoever the team recognizes) settles it, and the ADR records the outcome, an option to unblock, not a hierarchy imposed (Amélie Benoit, CraftCode Podcast Episode 7).
+- **ADRs** (*Architecture Decision Records*), despite the name, an ADR is not only for architecture: it fits **team and process decisions** too, on two grounds. Martin Fowler defines one as *"a short document that captures and explains a single decision relevant to a product or ecosystem"*, a scope of *a product or ecosystem*, not architecture alone; and the MADR template says it in its very name, *Markdown **Any** Decision Record*. The draft ADR this skill hands over uses **its own format**: Michael Nygard's original sections (*context, decision, consequences*) plus a *why*, an owner and a review date; from MADR it borrows two things: a short **considered options** section, two or three including "change nothing for now", because a single proposed solution anchors the debate (the **anchoring** bias, Tversky & Kahneman, 1974); and the **chosen option** of its *decision outcome*, which the team fills in when it accepts the draft (it may adopt only one of the proposed levers: the ADR carries one **move**, and one or two **levers** to start it). One short file per significant decision; store with the code, searchable; open a window to challenge before it locks. **Rejected** is a normal outcome, not a failure: keep the record with its reason (statuses such as draft, accepted, rejected, deprecated, superseded, as Amélie Benoit's team uses them), so neither a newcomer nor an agent re-proposes an approach already set aside (Andrea Laforgia closed an AI-generated PR that did exactly that); declining is a choice too. An ADR documents a decision, it is not where the decision gets made: hold the discussion in a retro or a short meeting rather than in PR comments, which don't scale; and if no consensus comes, someone with the legitimacy to decide (a tech lead, or whoever the team recognizes) settles it, and the ADR records the outcome, an option to unblock, not a hierarchy imposed (Amélie Benoit, CraftCode Podcast Episode 7).
 - **Breadcrumbs** (James Herr's team, AI Agents Montréal Talk #20), short end-of-session notes (where we landed, what's next) in a shared channel, for absent teammates and your future self, carrying the mental model across handoffs and time zones.
 - **Last responsible moment**, defer a decision until *not* deciding would start to cost more than deciding; commit when you must, not before, so you choose with the most information and don't over-invest in something that may still change.
 - **Pairing**, two people, one task: *driver* types, *navigator* thinks ahead; swap roles regularly.
@@ -905,21 +907,23 @@ reaches the absent is thin. Feedback is the engine, so this floor caps the
 whole profile.
 
 ## Considered options
-- Adopt ADRs + a lightweight blameless retro (the proposed move)
-- A shared decision log in the team wiki, without a retro
+- Both levers: ADRs + a lightweight blameless retro (the proposed move)
+- One lever only, to start smaller: ADRs, or the retro (say which)
 - Change nothing for now
-(Two or three options keep the first idea from framing the whole debate.)
+(Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Adopt ADRs (short written decision records: context, decision, why,
-consequences) + a lightweight blameless retro on a regular cadence, with a
-protected window to challenge before decisions lock.
+Move: make feedback durable across time.
+Levers (one or two, to start with): (a) ADRs (short written decision records:
+context, decision, why, consequences); (b) a lightweight blameless retro on a
+regular cadence, with a protected window to challenge before decisions lock.
 
 ## Why
 The live/in-the-room loops already work; what's thin is the loop across TIME
  - an absent teammate can read the code but not reconstruct WHY it was done
-this way. Writing the why down (an ADR) + a regular retro is the cheapest way
-to carry the reasoning forward to whoever wasn't in the room.
+this way. (a) ADRs carry that why forward to whoever wasn't in the room;
+(b) a regular retro turns what the team learns into the next thing to try.
+Each lever alone already helps; together, the loop reaches across time.
 
 ## Consequences
 - Now: the ADRs need a home in the repo (docs/adr/) and the habit of writing
@@ -934,9 +938,10 @@ to carry the reasoning forward to whoever wasn't in the room.
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter, ~2026-10-03)
+Chosen option (filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
-accepts it - then change Status to "Accepted / Trying". Suggest, never impose.
+accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
 If the team declines it, change Status to "Rejected" and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
@@ -953,7 +958,7 @@ remembers and can revisit it later - a memory, not a contract.
 This ADR does NOT break the tool's rule against scores, boards and KPIs: that rule is
 about the NUMBER (your level) - you never turn the measure into a target (Goodhart's trap:
 once a measure becomes a target, it stops measuring anything). The ADR measures
-NOTHING - it only traces a decision to act.
+NOTHING, and it must stay that way: it only traces a decision to act.
 So this is an EXPERIMENT-commitment, not a result-commitment: the team commits to
 TRYING it and REVIEWING on the date above - not to hitting a number or a deadline.
 If it doesn't help, adjust or drop it: that's learning, not failure. Never convert it
