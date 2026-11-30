@@ -289,7 +289,7 @@ Chosen option (filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
 accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
-If the team declines it, change Status to "Rejected" and keep the file with its reason
+If the team declines it, change Status to "Rejected", fill in "Change nothing for now" as the chosen option, and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity
@@ -942,7 +942,7 @@ Chosen option (filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
 accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
-If the team declines it, change Status to "Rejected" and keep the file with its reason
+If the team declines it, change Status to "Rejected", fill in "Change nothing for now" as the chosen option, and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity
