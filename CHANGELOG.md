@@ -3,12 +3,12 @@
 All notable changes to the `team-maturity-self-locator` skill are recorded here.
 The skill line is versioned independently from the research-suite documents.
 
-## [1.3.0] - 2026-11
+## [1.3.0] - 2026-12
 
 Richer content and a sharper ADR; same assessment flow, same Waypoint format (v1). Backward-compatible: a Snapshot saved with 1.2.x loads unchanged.
 
 - **Axis 1 (the three bounds) rated through three short questions**, one per bound (information: what we can know; cognition: what we can make sense of; time: when we can think it through). The axis takes the lowest of the three, never an average, and names the bound that pulls it down. Time is now spelled out on every rung (L5: time protected by the system).
-- **What a level is made of**: "environment" and "culture" are now defined where the skill uses them (the environment = the organizational devices; the culture = the habits, norms and assumptions a team shares without deciding them), and a new explainer, on request, sets out the three spheres (environment, culture, actors; Alexandre-Bailly et al., 2016, Crozier & Friedberg), how a team relates to them level by level, and why AI, as a device, amplifies whatever culture it lands on.
+- **What a level is made of**: "environment" and "culture" are now defined where the skill uses them (the environment = the organizational devices; the culture = the habits, norms and assumptions a team shares without having to decide them), and a new explainer, on request, sets out the three spheres (environment, culture, actors; Alexandre-Bailly et al., 2016, Crozier & Friedberg), how a team relates to them level by level, and why AI, as a device, amplifies whatever culture it lands on.
 - **Every rung illustrated**: the few rungs that had no concrete example now have one (axes 4 to 9), so a team can recognise itself.
 - **ADR: one move, one or two levers, a chosen option**: the draft ADR now separates the **move** from the one or two **levers** that start it, offers a smaller start among the considered options (one lever only), explains in the *why* what each lever brings on its own and together, and adds a **chosen option** line the team fills in when it decides (borrowed from MADR's *decision outcome*; declining = status *Rejected* with "Change nothing for now" as the chosen option); the ADR measures nothing, "and it must stay that way".
 - **A sharper ADR**: a short *Considered options* section (including "change nothing for now"), a *What we give up* line, where the discussion happens (a retro or a short meeting, not PR comments), who settles it if no consensus comes, and *Rejected* as a normal outcome to keep. The artifacts handed to a team (Snapshot, Waypoint, ADR) carry no third-party names; credits stay in the skill.
