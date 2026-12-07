@@ -118,6 +118,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
   | The levers and the ADR's wording (context, options, why) | No | proposed by the model from the library of levers (remedy library) and what the team said; they can vary from one run to the next, it is a draft the team ratifies, changes or rejects |
 - Note **which axes sit at the floor** (often more than one), those are where to work.
 - Note any **sharp drop** between otherwise-high axes, that's a ceiling.
+- **The gap between devices and culture** (read it only when it shows). Compare the axes that lean clearly to the **culture** (2. Psychological safety, 8. Culture / Westrum) with those that lean clearly to the **devices** (4. Flow, 5. Team cognitive load); the other five lean both ways and stay out of this comparison. Take the lower score on each side. Mention a gap **only if it is two rungs or more**, in one or two modal sentences, never a verdict: **devices ahead of the culture**, tools or rules put in place before the culture is ready can be emptied of their meaning (the green CI nobody looks at), so the next step may gain from working on the culture; **culture ahead of the devices**, the team is ready but its momentum may rest on willpower, so the next step may gain from putting it into a device the team owns (a ritual, a rule, a tool). Say nothing when the gap is smaller. It changes neither the level nor the move.
 
 ## Output (give all of this, briefly)
 
