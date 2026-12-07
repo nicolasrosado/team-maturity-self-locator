@@ -3,6 +3,21 @@
 All notable changes to the `team-maturity-self-locator` skill are recorded here.
 The skill line is versioned independently from the research-suite documents.
 
+## [1.4.0] - 2026-12
+
+A clearer start and a safer way out; same assessment, same level rule, same Waypoint format (v1, with one optional field). Backward-compatible: a Snapshot saved with 1.3.x loads unchanged.
+
+- **Who is answering, asked every time**: at the start, the skill asks whether the team is rating together or one person is giving a personal read of the team, warmly and with nothing to prepare, never implying one is better. A personal read is named as that person's view of the team's level. The answer is recorded in the Waypoint as an optional `mode:` field (`team` or `personal`); older Waypoints without it load unchanged.
+- **The ADR stays a team proposal, and is not a personal action plan**: with a personal read, the aim is still the first step that improves the team's situation; the read points at the team's environment and culture, never at a person's shortcoming, and the levers aim to change the environment and/or the culture.
+- **Where to decide follows psychological safety and the mode**: with psychological safety at 3 or above and a team rating together, a retro or a short meeting; with psychological safety at 1-2, or a personal read, a one-to-one with whoever can decide, or an ally first, then the team when it can. The ADR carries the resulting sentence, never the reasoning.
+- **The paradox, named where it changes behaviour**: the tool helps most where it is hardest to use, so the open asks for nothing and the close only proposes.
+- **Calculated, not guessed**: asked whether the AI decides the level, the skill says plainly that the level and the floor follow a fixed rule (same answers, same level), that the move comes from the scale's table, and that only the ADR's levers and wording are drafted by the model, with a short table of what is fixed and what is proposed.
+- **"Hold" made explicit**: holding means not losing what has been gained; at L1, a healthier line, not letting things get worse while the team takes its first step.
+- **New levers for a shared model**: an ontology (the domain's concepts and their relations, so people and agents reason from the same ones), Event Storming and Example Mapping to build the model together, Value Stream Mapping to see the whole flow; credited in the skill (presented by Bernadin Namoano and Yoan Thirion, CraftCode; Event Storming by Alberto Brandolini).
+- **No third-party names in the artifacts**, now an explicit rule: the Snapshot, Waypoint and ADR travel into the team's own repos, where they stay as the record of its decisions, so they carry no speaker's or author's name; each lever is described by what it is, never by who presented or credited it. Credits stay in the conversation and in the skill.
+- **Content made explicit**: why one visible act of leadership vulnerability, repeated, makes it safe to belong; predictive TDD explained (the red step stated as a hypothesis); the culture defined as what a team shares without having to decide it *each time*.
+- **The library of levers**: the remedy library, first drawn from the companion ebook, is named as enriched with practices from the meetup talks and podcast episodes.
+
 ## [1.3.0] - 2026-12
 
 Richer content and a sharper ADR; same assessment flow, same Waypoint format (v1). Backward-compatible: a Snapshot saved with 1.2.x loads unchanged.
