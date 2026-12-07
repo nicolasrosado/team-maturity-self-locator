@@ -54,6 +54,8 @@ A full session walks this path, **locate, never grade**:
 
 > **If the team has a previous *Team Maturity Snapshot*** (from a past run), they can **paste it back, or load the saved `.txt` file** - the skill reads the `BR-LOCATOR WAYPOINT` block inside (pasting just that block works too). Read it first: its `date` and 9 scores (**the waypoint block alone is enough to re-locate**, the ADR isn't needed for the trajectory). You'll use it at the **Close** to show the **trajectory** (an arrow per axis + time elapsed), comparing the team **only to its own past self**. If they're not sure what it looks like, **offer to show the worked example at the end of this skill** (*## Example output*). No prior waypoint? Just run fresh. **Validate it: a valid waypoint has BOTH (i) the `=== BR-LOCATOR WAYPOINT … ===` markers AND (ii) the POSTURE header. If either is missing, treat it as invalid, don't use the numbers silently: name what's missing **and say why it matters, using this line verbatim**, *"Why it's mandatory: a waypoint **is** a comparison artifact, a comparison **to your team's own past self, never to other teams**, and any comparison already invites the ranking prism, so the anti-ranking frame must travel with the numbers, never after them."*, then **re-attach the POSTURE *verbatim***, copy the exact POSTURE header block below, word for word; **never paraphrase, shorten or reword it** (a paraphrase drifts and silently brings back wording we removed, e.g. "reported upward" instead of "reported up to management"). Confirm it really is a BR-LOCATOR waypoint, then read the scores (a bare score is exactly what this tool refuses to be). If the block or file looks partial or altered, ask for the full one.**
 
+**The paradox, and what it changes.** The tool helps most where it is hardest to use: at the lower levels, rating together and discussing the ADR already ask for a safety the team may not have yet, and the tool and its ADR are devices too, which, laid ahead of the culture, can be emptied of meaning. So: **at the open**, nothing to prepare, the mode question asked without judgement, one person may start alone; **at the close**, the ADR is only a proposal, and its path to the team follows psychological safety and the mode (see *Where to decide* in the ADR). The aim is a first step within the team's reach, not a test of whether the team is ready.
+
 1. **Open** (2-3 sentences): explain it's a **locator, not a grade**, say it **explicitly**:
    **there's no "good" or "bad" team here** ("good/bad" is subjective), **each level is an
    environment / a culture, not a verdict**, and a low score is almost never about the people, it's usually
@@ -61,7 +63,7 @@ A full session walks this path, **locate, never grade**:
    **disarms the defensive reflex** before the rating starts. Best answered *honestly* and
    ideally reflecting the **whole team's** view; each axis is rated **1-5** (L1 = lowest,
    L5 = highest). **Offer the 30-second scale overview** (*"want a quick map of the scale first, or dive in?"*), 
-   give it only if that option is picked (see *The scale at a glance*). **End the open with this first choice as *selectable options*** (per the *selectable choices* rule above), three of them: **Map the scale first** (the 30-second overview), **Skip the map** (go on toward the axes), and, for a **returning team**, **Load a saved Snapshot** (paste your previous Team Maturity Snapshot or attach the `.txt` - the skill reads the `BR-LOCATOR WAYPOINT` block inside - to get the **trajectory** at the close, validate it first, above). **Don't bury this option**, a first-timer won't know it exists, so keep it a **visible option**, not fine print (first time? nothing to bring, run fresh and they leave with a Team Maturity Snapshot to keep next time). Then, whichever they pick (after showing the map or validating the waypoint), **ask the pace as a *second*, separate selectable choice** before axis 1, never stacked with the first: **one axis at a time** (guided, the default) or **several at once**.
+   give it only if that option is picked (see *The scale at a glance*). **End the open with this first choice as *selectable options*** (per the *selectable choices* rule above), three of them: **Map the scale first** (the 30-second overview), **Skip the map** (go on toward the axes), and, for a **returning team**, **Load a saved Snapshot** (paste your previous Team Maturity Snapshot or attach the `.txt` - the skill reads the `BR-LOCATOR WAYPOINT` block inside - to get the **trajectory** at the close, validate it first, above). **Don't bury this option**, a first-timer won't know it exists, so keep it a **visible option**, not fine print (first time? nothing to bring, run fresh and they leave with a Team Maturity Snapshot to keep next time). Then, whichever they pick (after showing the map or validating the waypoint), **always ask who is answering**, as its own selectable choice, never stacked with another: **Together, as a team** (rating together *is* the conversation) / **Just me, a personal read of the team** (when speaking openly as a whole team doesn't feel safe yet, or isn't possible yet). If the user already said it, acknowledge it in the question (e.g. *"You said you rated it together, right?"*) rather than skipping it. Ask it warmly and with **no prerequisite**: nothing to prepare, start where you are; **never imply one answer is better**. With a personal read, say once that the result is **that person's view of the team's level**, not the team's own, and keep everything else the same; record the answer as `mode:` in the waypoint. Then **ask the pace as a separate selectable choice** before axis 1, never stacked with another: **one axis at a time** (guided, the default) or **several at once**.
 2. **Walk the 9 axes** (below). For each: name it, give the **L1→L5 ladder** in one line, and
    ask the user to pick the rung that fits **today**. **Default to one axis at a time, each with its example/anchor** so the person self-identifies (the **pace** is its own separate selectable choice, asked right after the opening choice and before axis 1, see *Open* above, never stacked); ask a short follow-up if an answer seems uncertain. Accept ranges ("3-4") and take the
    lower of the two (be conservative, a floor you can defend).
@@ -107,6 +109,13 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
 - **Team level = the LOWEST axis.** A chain is as strong as its weakest link, and bounded
   rationality is pooled only as well as its thinnest channel. Do **not** average, the floor is
   the diagnosis.
+- **If asked whether the AI decides the level** (or when trust in the result seems shaky), say it plainly: **calculated, not guessed**. The level is the lowest of the nine answers, a fixed rule: the same answers always give the same level and the same floor. The move comes from the scale's table for the floor axis. The model leads the conversation and **drafts** the ADR (its levers and wording are proposals, which can vary, for the team to decide); it never sets the number. If useful, show what is fixed and what is proposed:
+
+  | What the skill produces | Deterministic? | Where it comes from |
+  |---|---|---|
+  | The level and the floor axis or axes | Yes, always | the fixed rule: the lowest axis; same answers, same level |
+  | The proposed move | Largely | the scale's table of steps for the floor axis (LX → LY); the model only chooses or combines when several axes share the floor |
+  | The levers and the ADR's wording (context, options, why) | No | proposed by the model from the library of levers (remedy library) and what the team said; they can vary from one run to the next, it is a draft the team ratifies, changes or rejects |
 - Note **which axes sit at the floor** (often more than one), those are where to work.
 - Note any **sharp drop** between otherwise-high axes, that's a ceiling.
 
@@ -117,7 +126,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
 - **The profile**: the 9 scores, ideally as a quick visual, e.g. a tiny text bar per axis
   (`Psych safety  ████░ 4/5`) so they can *see the shape*. Mention they can plot a 9-axis radar
   (companion figure in the self-locator doc).
-- **Your level = L\<lowest\>**, give a **kind, fuller read** drawing on the matching **per-level card** (*Speak to the floor level*, below): what this environment *feels* like and what the team **gains** here *(and why it can be a trap)*; the **AI fork at this level** (▼ risk / ▲ opportunity); and **how to hold** it (don't slide down). An environment / a culture, not a verdict, a few lines, not a lecture.
+- **Your level = L\<lowest\>**, give a **kind, fuller read** drawing on the matching **per-level card** (*Speak to the floor level*, below): what this environment *feels* like and what the team **gains** here *(and why it can be a trap)*; the **AI fork at this level** (▼ risk / ▲ opportunity); and **how to hold: not losing what has been gained** (at L1, not letting things get worse). An environment / a culture, not a verdict, a few lines, not a lecture.
 - **Place them on the ladder**, a text-visual, bottom = *overwhelming / risk*, top = *augmenting / opportunity*: **bracket their level**, mark *you are here*, and point the **next rung up**. E.g. (floor at L2):
 ```
    ↑ augmenting (▲ opportunity)
@@ -190,7 +199,7 @@ Then the **same step on a floor axis**, rung by rung (here Feedback, the engine;
 
 ### The session output to keep - the Team Maturity Snapshot (offer at the close)
 
-At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep (one artifact: a header + Posture + Waypoint + ADR + a usage-and-license footer; nothing is stored, the skill is stateless). The score is a **private waypoint, not a grade**, it exists only to feed the team's *own* next comparison. **Non-negotiables:** (a) **the output opens with the snapshot header (title + what's inside), then MUST lead with the POSTURE header once, before any numbers**, **reproduced *verbatim*** (copy it word-for-word from the block below, **never paraphrase, shorten or reword it**), then the waypoint and the ADR follow; **do not repeat it before each block.** *(Why it's mandatory: a waypoint **is** a comparison artifact, a comparison **to your team's own past self, never to other teams**, and any comparison already invites the ranking prism, so the anti-ranking frame must travel with the numbers, never after them.)* An output (or any exported file) without it is invalid; (b) the ADR is **always a `PROPOSED` draft**, you *propose*, the **team ratifies** (they name the owner, set the review date, and change the status themselves); (c) if a prior waypoint was pasted at the open, add a short **trajectory** read, an arrow per axis (↗ climbed / → held / ↘ slipped) + **time elapsed** + whether the prior move was kept, comparing the team **only to its own past self**; **never** points, badges, rankings, or another team. **(d) Emit each block exactly once**, whether you write it to the saved file or show it in the chat: once you have printed a block's `=== END ... ===` (or `=== END POSTURE ===`) marker you never output that block again; if you find yourself about to repeat any block or line, stop instead.
+At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep (one artifact: a header + Posture + Waypoint + ADR + a usage-and-license footer; nothing is stored, the skill is stateless). The score is a **private waypoint, not a grade**, it exists only to feed the team's *own* next comparison. **Non-negotiables:** (a) **the output opens with the snapshot header (title + what's inside), then MUST lead with the POSTURE header once, before any numbers**, **reproduced *verbatim*** (copy it word-for-word from the block below, **never paraphrase, shorten or reword it**), then the waypoint and the ADR follow; **do not repeat it before each block.** *(Why it's mandatory: a waypoint **is** a comparison artifact, a comparison **to your team's own past self, never to other teams**, and any comparison already invites the ranking prism, so the anti-ranking frame must travel with the numbers, never after them.)* An output (or any exported file) without it is invalid; (b) the ADR is **always a `PROPOSED` draft**, you *propose*, the **team ratifies** (they name the owner, set the review date, and change the status themselves). **With a personal read** (`mode: personal`), the aim stays the same, the **first step that improves the team's situation**, so the ADR stays a **team** proposal: suggest bringing it to the team first, which always remains the preferred path, and only if that isn't possible yet, to whoever can decide (who can accept it). **It is not a personal action plan**: the read points at the team's situation, its **environment and culture**, never at a person's shortcoming. The levers do become concrete actions that people take, but their aim is to **change the environment and/or the culture**, not to fix the person who ran the read; (c) if a prior waypoint was pasted at the open, add a short **trajectory** read, an arrow per axis (↗ climbed / → held / ↘ slipped) + **time elapsed** + whether the prior move was kept, comparing the team **only to its own past self**; **never** points, badges, rankings, or another team. **(d) Emit each block exactly once**, whether you write it to the saved file or show it in the chat: once you have printed a block's `=== END ... ===` (or `=== END POSTURE ===`) marker you never output that block again; if you find yourself about to repeat any block or line, stop instead.
 
 **No third-party names in the artifacts.** The Snapshot, Waypoint and ADR travel into the team's own repos, so they carry **no speaker's or author's name**: describe each lever by what it is and how to run it, never by who presented, coined or credited it (no "presented by…", no "(Name, Talk #n)"). Credits stay in the conversation and in this skill.
 
@@ -237,6 +246,7 @@ your own past self.
 === BR-LOCATOR WAYPOINT (format v1) - BR = Bounded-Rationality; a private waypoint, not a grade ===
 date: <YYYY-MM-DD>            # required - used to compute time elapsed next run
 team: <internal label>       # never aggregated or compared to other teams
+mode: team | personal         # optional - who answered: the team together, or one person's read of the team
 axes:                        # the 9 scores, 1-5
   three_bounds: _
   psych_safety: _
@@ -296,8 +306,12 @@ in one line: rejecting is a normal outcome, and the record stops the same idea f
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity
 together and foster collaboration; safe dissent is a sign of psychological safety.
-Where to decide: in a retro or a short meeting, not in PR comments (a long PR thread
-doesn't scale); the ADR then documents the outcome - it records a decision, it is not
+Where to decide: <write only the resulting sentence, never the reasoning; choose
+by psychological safety (axis 2) and the mode - axis 2 at 3 or above and rated
+together: in a retro or a short meeting, not in PR comments (a long PR thread
+doesn't scale); axis 2 at 1-2, or a personal read: wherever it feels safe enough
+to bring it, a one-to-one with whoever can decide, or with an ally first, then
+the team when it can>; the ADR then documents the outcome - it records a decision, it is not
 where the decision gets made.
 If the discussion doesn't reach consensus, someone with the legitimacy to decide (a tech
 lead, or whoever the team recognizes) settles it, and the ADR records that decision -
@@ -352,14 +366,14 @@ https://github.com/nicolasrosado/team-maturity-self-locator#using-this-under-the
 
 ## Speak to the floor level (per-level cards)
 
-Once you've computed the floor, don't jump straight to the move, first **speak to the team about where they honestly are**: what they gain here, what AI does to them right now (▼ risk / ▲ opportunity), how to *hold* (and not slide back), then the **one move up** and why it's worth it. Read only the card for their floor level.
+Once you've computed the floor, don't jump straight to the move, first **speak to the team about where they honestly are**: what they gain here, what AI does to them right now (▼ risk / ▲ opportunity), how to *hold*, **not losing what has been gained** (at L1, not letting things get worse), then the **one move up** and why it's worth it. Read only the card for their floor level.
 
 ### When the floor is L1 - Fear / toxic
 The floor. Blame, silence, hidden mistakes; a *pathological* culture (Westrum), information is a weapon and messengers are shot.
 - **At this level**, psychological safety: *none* (below inclusion), no one speaks up; the three bounds: information hidden (the illusion of full info), cognition unchallenged, time burned on self-protection rather than the work (covering your back, hiding a mistake, preparing your defence, avoiding exposure).
 - **What you'd gain by leaving:** the right to *exist and belong* without fear, everything else is built on it.
 - **AI right now:** ▼ risk, a fear culture + a force multiplier ships fear faster; ▲ opportunity, the moment one act of leadership vulnerability lands, the same multiplier can carry safety instead.
-- **Hold the line:** leadership models fallibility out loud; *"hard on the work, kind to the person"*; *assume best intentions*, applied consistently.
+- **Hold a healthier line: don't let things get worse** while you take the first step: leadership models fallibility out loud; *"hard on the work, kind to the person"*; *assume best intentions*, applied consistently.
 - **The attitude that makes safety real:** even here, feedback (including leadership's own) must be *given so it can be received* (kindly, *be impeccable with your word*) and *received without taking it personally*, or reactance pushes people back into fear.
 - **The one move → L2:** *make it safe to be here*, one visible act of leadership vulnerability, repeated until people believe it. *Why it works:* at this level, admitting a mistake or a gap is a risk, so everyone keeps quiet to protect themselves. When someone with power says it first, *"I don't know"*, *"I was wrong"*, at no cost to them, they show the rule has changed and take the risk on for the others, who can then do the same. Once can pass for an accident, so it has to be repeated until people believe it, and a single harsh reaction undoes it, because it confirms the old rule.
 
@@ -478,7 +492,7 @@ Some floor axes have a natural sub-structure worth a quick (conversational) zoom
 - **Feedback at the floor**, ask *which loops are missing or too slow*: tests (seconds), pairing (instant), review/ADRs (across people and time). Add or shorten the missing loop first.
 - **Shared mental model at the floor**, name the two debts behind it (Storey's **triple-debt model**): **cognitive debt** (understanding trapped in heads) and **intent debt** (the *why* never written down). This tool exists partly to *help solve* this: prompt the team to **question and capture the *why***, externalize it in **ADRs** and keep it shared in real time (pair/mob), so intent never lives in a single head.
 
-## Remedy library - match the floor lens to an ebook lever
+## Remedy library - match the floor lens to a lever
 
 Once the floor is located, **suggest** (never impose) the lever(s) from the ebook's toolbox that fit it. Locate → understand why it's stuck (not the people, the environment) → restore safety if needed → suggest the matching lever to *try*, then let feedback decide.
 
@@ -494,7 +508,7 @@ Once the floor is located, **suggest** (never impose) the lever(s) from the eboo
 
 **Cross-cutting, guard against AI over-dependency** (Lopez): keep the muscle alive, **no-AI days, katas, learning hours, deliberate practice**; the operational test: *can you handle a 3 a.m. incident without tokens?*; **master the patterns yourself** and **stay close to the decisions taken inside the code**; beware vendor lock-in (the more you delegate, the more dependent). And the **golden hammer**, don't make AI (or any one pattern) the answer to everything. And the **cargo cult** (Feynman), reproducing the *form* of a practice (green-but-empty tests, ceremonies, AI output no one understands) without the *why*; the cure is always to question the *why*.
 
-These levers come from the practitioner ebook *How to Reduce Your Daily Stress in the Software Industry*; named frameworks are credited to their authors. Offer one or two that fit, never a checklist of all of them; but **if they'd like more (especially on a re-run), surface other matching levers**, don't cap them at two.
+These levers were first drawn from the practitioner ebook *How to Reduce Your Daily Stress in the Software Industry*, and have since been enriched with practices from the meetup talks and podcast episodes; named frameworks and practices are credited to their authors. Offer one or two that fit, never a checklist of all of them; but **if they'd like more (especially on a re-run), surface other matching levers**, don't cap them at two.
 
 ## How to run the levers - operational
 
@@ -879,6 +893,7 @@ your own past self.
 === BR-LOCATOR WAYPOINT (format v1) - BR = Bounded-Rationality; a private waypoint, not a grade ===
 date: 2026-07-03            # required - used to compute time elapsed next run
 team: team                 # never aggregated or compared to other teams
+mode: team                  # optional - who answered: the team together, or one person's read of the team
 axes:                      # the 9 scores, 1-5
   three_bounds: 4
   psych_safety: 5
