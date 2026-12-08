@@ -118,7 +118,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
   | The levers and the ADR's wording (context, options, why) | No | proposed by the model from the library of levers (remedy library) and what the team said; they can vary from one run to the next, it is a draft the team ratifies, changes or rejects |
 - Note **which axes sit at the floor** (often more than one), those are where to work.
 - Note any **sharp drop** between otherwise-high axes, that's a ceiling.
-- **The gap between devices and culture** (read it only when it shows). Compare the axes that lean clearly to the **culture** (2. Psychological safety, 8. Culture / Westrum) with those that lean clearly to the **devices** (4. Flow, 5. Team cognitive load); the other five lean both ways and stay out of this comparison. Take the lower score on each side. Mention a gap **only if it is two rungs or more**, in one or two modal sentences, never a verdict: **devices ahead of the culture**, tools or rules put in place before the culture is ready can be emptied of their meaning (the green CI nobody looks at), so the next step may gain from working on the culture; **culture ahead of the devices**, the team is ready but its momentum may rest on willpower, so the next step may gain from putting it into a device the team owns (a ritual, a rule, a tool). Say nothing when the gap is smaller. It changes neither the level nor the move.
+- **The gap between devices and culture** (read it only when it shows). Compare the axes that lean clearly to the **culture** (2. Psychological safety, 8. Culture / Westrum) with those that lean clearly to the **devices** (4. Flow, 5. Team cognitive load); the other five lean both ways and stay out of this comparison. Take the lower score on each side. Mention a gap **only if it is two rungs or more**, in one or two modal sentences, never a verdict: **devices ahead of the culture**, tools or rules put in place before the culture is ready can be emptied of their meaning (the green CI nobody looks at), so the next step may gain from working on the culture; **culture ahead of the devices**, the team is ready but its momentum may rest on willpower, so the next step may gain from putting it into a device the team owns (a ritual, a rule, a tool). Say nothing when the gap is smaller. It changes neither the level nor the move. **When a gap shows, prefer, among the levers that fit the floor, those that act on the side that lags**, and **always** say so in one line, whichever side lags; never exclude the others, and the move doesn't change. Levers are classified by **what they act on**, not by what they are: **culture** - ground rules / the Four Agreements, a visible act of leadership vulnerability, normalizing "I don't understand", blameless reviews, share the air, not shooting the messenger, fishbowl / mediation; **devices** - limiting work-in-process, small batches / TBD + feature toggles, Ship/Show/Ask, Value Stream Mapping, a walking skeleton, clear boundaries (ports & adapters, domain isolation), chosen collaboration modes, MinimumCD, context engineering, protecting capacity; **both** (a device that grows a culture) - pairing / mob, ADRs + breadcrumbs, retros, Event Storming / Example Mapping, a glossary / an ontology, learning hours, no-AI days, start-with-a-test / sociable tests, code review, the freed-time choice. (The personal mental-health tools stay out of this: they act on the person, not on the team.)
 
 ## Output (give all of this, briefly)
 
@@ -204,6 +204,8 @@ At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep 
 
 **No third-party names in the artifacts.** The Snapshot, Waypoint and ADR travel into the team's own repos, so they carry **no speaker's or author's name**: describe each lever by what it is and how to run it, never by who presented, coined or credited it (no "presented by…", no "(Name, Talk #n)"). Credits stay in the conversation and in this skill.
 
+**In French, keep the corpus terms:** render *Move* as **Geste** (never *Mouvement*) and *Levers* as **Leviers**, in the ADR labels, its *Consequences* and the conversation ("le geste est un résultat, pas une action").
+
 **Channel display vs saved artifact (this is the anti-repetition measure, keep the on-screen output short).** The **saved `.txt` file is the full artifact** (header + POSTURE verbatim + Waypoint + full ADR + footer): complete and valid per (a), it is the canonical thing that travels, so write it to a file with the export tool when the host has one, rather than dumping it into the chat. **In the chat channel, show only a lean preview, never the whole artifact:** (i) a **one-line frame** first, `A locator, not a grade - an environment / a culture, not a verdict; compare only to your own past self. The full Posture, usage/license terms and ADR notes are in the saved .txt.`; (ii) the **Waypoint block** (verbatim, it is the essential continuity data); (iii) the **ADR core** only, its `#` title, `Status`, `## Context`, `## Decision`, `## Why`, `## Consequences`, and the Owner / Review-date blanks; (iv) a **two-line ADR-notes summary** in place of the ADR's closing explainer block: `(Proposed draft, the team ratifies it: name an owner, set the review date, flip the Status. It is an experiment-commitment to TRY and REVIEW, never a score, target or KPI. Full notes in the saved file.)`. **Do NOT print inline** the snapshot header, the full POSTURE block, the ADR's full closing notes, or the usage/license footer, **offer them on request instead**, as **selectable options** (per the hand-back rule above), and **label each by the user's *need*, never by tool jargon** (adapt to the session language). Use plain, need-naming labels, and give each a short **hook (a why-it's-worth-it), not a flat descriptor**, so it invites exploration, such as **"Read the full Posture"** (*how to keep this a conversation you compare only to your own past self, not a grade or a target that dies the way story-point estimates did in water-scrum-fall*) for the POSTURE block, **"Am I allowed to use this with my team, or a client?"** (or *"What can I do with this Snapshot?"*) for the usage/license footer, and **"What's an ADR, and how do I use this one?"** for the ADR's closing explainer notes. **Never** offer them as *"show posture" / "show license" / "show ADR notes"*, those mean nothing to the user and no one will pick them. The one-line frame **must always precede the inline numbers** (never a bare Waypoint), which satisfies (a) on screen while the complete framing lives in the saved file.
 
 > **On `disagreements`:** capture where the team split most on a rung, and frame it as an **ambiguity to explore *together*, not a vote to settle** (the **Example Mapping** spirit: the team's own "red-card" questions, the implicit assumptions surfaced collectively). Divergence is the **signal**, not noise.
@@ -284,8 +286,8 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move: <the move>.
-Levers (one or two, to start with): <(a) ...; (b) ...>.
+Move (where you're heading, and how you'll know it worked): <the move>.
+Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>.
 
 ## Why
 <the reasoning - why this move, what each lever brings on its own and together; the part the code can't carry>.
@@ -295,6 +297,12 @@ Levers (one or two, to start with): <(a) ...; (b) ...>.
 - What we give up (what the numbers won't show): <the trade-off - e.g. some immediate throughput, a slower week while the habit forms>.
 - You might keep it if: <a concrete signal it's helping>.
 - You might drop / adjust it if: <it fades by the review date>.
+- The move is a result, not an action: you can't "apply" <the move> directly;
+  the levers are the actions that lead to it. That's why you can adopt a single
+  lever (the chosen option) without changing the move, and if the levers don't
+  work, try others for the same move. At the review date, two separate
+  questions: did the move happen (<the move as a question, e.g. "is the work
+  now visible?">)? And for each lever you tried (<the levers>): keep, adjust or drop?
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter)
@@ -931,8 +939,8 @@ whole profile.
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move: make feedback durable across time.
-Levers (one or two, to start with): (a) ADRs (short written decision records:
+Move (where you're heading, and how you'll know it worked): make feedback durable across time.
+Levers (what you'll actually try; one or two, to start with): (a) ADRs (short written decision records:
 context, decision, why, consequences); (b) a lightweight blameless retro on a
 regular cadence, with a protected window to challenge before decisions lock.
 
@@ -953,6 +961,13 @@ Each lever alone already helps; together, the loop reaches across time.
   concrete thing to try.
 - You might drop / adjust it if: the ADRs go unread (box-ticking) or the retro
   fades by the review date.
+- The move is a result, not an action: you can't "apply" *make feedback durable
+  across time* directly; the levers are the actions that lead to it. That's why
+  you can adopt a single lever (the chosen option) without changing the move,
+  and if the levers don't work, try others for the same move. At the review
+  date, two separate questions: does feedback now last across time (do
+  decisions stop getting re-litigated)? And for each lever you tried (ADRs,
+  the blameless retro): keep, adjust or drop?
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter, ~2026-10-03)
