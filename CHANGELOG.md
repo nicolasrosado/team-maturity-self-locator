@@ -3,6 +3,16 @@
 All notable changes to the `team-maturity-self-locator` skill are recorded here.
 The skill line is versioned independently from the research-suite documents.
 
+## [1.5.0] - 2026-12
+
+Reading the gap between a team's devices and its culture, and a clearer ADR for the team that receives it. Same level rule, same Waypoint format (v1). Backward-compatible: a Snapshot saved with 1.4.x loads unchanged.
+
+- **The gap between devices and culture**: the read-out now compares the axes that lean clearly to the culture (psychological safety, Westrum culture) with those that lean clearly to the devices (flow, team cognitive load), the lower score on each side. A gap is named only when it is two rungs or more, in modal terms: devices ahead of the culture (tools or rules put in place before the culture is ready can be emptied of their meaning), or culture ahead of the devices (the momentum may rest on willpower). The five mixed axes count for the level, the move and the levers, but not for the gap, since a low score there doesn't say which side the difficulty comes from. The gap changes neither the level nor the move.
+- **Levers classified by what they act on**, not by what they are: culture, devices, or both (a device that grows a culture). When a gap shows, the skill prefers, among the levers that fit the floor, those that act on the side that lags, and always says so in one line; it never excludes the others. The personal mental-health tools stay out of this: they act on the person, not on the team.
+- **The move and the levers, explained in the ADR**: the labels now say what each is (*Move: where you're heading, and how you'll know it worked*; *Levers: what you'll actually try*), and *Consequences* adds that the move is a result, not an action: the team applies the levers, can adopt a single one without changing the move, and can try others if they don't work. At the review date, two separate questions: did the move happen? And for each lever: keep, adjust or drop?
+- **French corpus terms**: in French, *Move* is rendered as *Geste* and *Levers* as *Leviers*, as in the scale.
+- **Trunk-based development and MinimumCD made explicit**: TBD is spelled out, and presented as one of MinimumCD's practices, which a team can adopt on its own first; MinimumCD is glossed as the minimum technical baseline for continuous delivery.
+
 ## [1.4.0] - 2026-12
 
 A clearer start and a safer way out; same assessment, same level rule, same Waypoint format (v1, with one optional field). Backward-compatible: a Snapshot saved with 1.3.x loads unchanged.
