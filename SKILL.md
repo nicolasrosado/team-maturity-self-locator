@@ -154,7 +154,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
  Culture (Westrum)       .    .    .   [4]   .
  Feedback (engine)       .   [2]   .    .    .   ◄ floor
 ```
-*By transition* has **two sub-reads**. First the **level step**, the team's actual next move on the ladder (drawn from the *per-level cards*):
+*By transition* has **two sub-reads**. First the **level move**, the team's actual next move on the ladder (drawn from the *per-level cards*):
 ```
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooling → resilient system
@@ -165,7 +165,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
  L1 → L2   fear → solo amplification
    ↓ overwhelming (▼ risk)
 ```
-Then the **same step on a floor axis**, rung by rung (here Feedback, the engine; rungs and ▲/▼ from *Migrating axis by axis* below):
+Then the **axis move** of a floor axis, rung by rung (here Feedback, the engine; rungs and ▲/▼ from *Migrating axis by axis* below):
 ```
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooled, fast → continuous, systemic
@@ -374,7 +374,7 @@ https://github.com/nicolasrosado/team-maturity-self-locator#using-this-under-the
 - **Logbook** *(carnet de route)* - the running file where the team keeps its successive Snapshots: its history, a memory aid, not a report.
 - **Practice** - what a team does (pairing, TDD, retros).
 - **Lever** - a practice, a tool or a principle chosen to move a given axis; so any practice used to move an axis is a lever, but not every lever is a practice. Some levers are not practices ("protecting capacity" is a principle, CINÉ a model); one practice can be a lever for several axes (pairing breaks isolation, shares the load and gives instant feedback).
-- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there. The move can stay while the levers change: if one doesn't work, try another for the same move. Two kinds: an **axis move**, one rung up on one axis (36 in all), and a **level move**, the whole team moving one level up (4 in all), which gathers what the floor axes' moves have in common. In the ADR, the move line carries one of the two: the level move when the floor axes point the same way, or one axis's move when a single axis holds the level down (or when the team picks one among several). The levers always come from the library of the floor axis, or axes. The practices a move names in brackets are examples, to illustrate the result; the levers to start with come from the library of levers (practices, tools and principles whose main effect is on that axis). So the levers proposed can differ from the examples in the move, and that's normal: an example shows what the result looks like, a lever is what to try first on that axis.
+- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there. The move can stay while the levers change: if one doesn't work, try another for the same move. Two kinds: an **axis move**, one rung up on one axis (36 in all, in *Migrating axis by axis* below), and a **level move**, the whole team moving one level up (4 in all, *The one move → Lx* in the per-level cards; L5 has none, only *Keep growing*), which gathers what the floor axes' moves have in common. In the ADR, the move line carries one of the two: the level move when the floor axes point the same way, or one axis's move when a single axis holds the level down (or when the team picks one among several). The levers always come from the library of the floor axis, or axes. The practices a move names in brackets are examples, to illustrate the result; the levers to start with come from the library of levers (practices, tools and principles whose main effect is on that axis). So the levers proposed can differ from the examples in the move, and that's normal: an example shows what the result looks like, a lever is what to try first on that axis.
 - **Lens and axis** - the same nine dimensions, seen two ways: a lens is the body of knowledge we read a team through (Clark's stages, Westrum, Team Topologies, Simon's bounds…); an axis is that lens turned into a 1-5 rating. Eight lenses, plus feedback, the engine, rated as a ninth axis: it is set apart because it is what makes the rest move (without it, a team can't see whether a move happened, nor learn from a lever); it runs across all the lenses. "The floor lens" and "the floor axis" mean the same thing.
 - **Level and rung** - a level is the whole team's environment (L1-L5), set by the floor axis; a rung is a position on one axis, rated 1 to 5. Rungs carry the level names (L1-L5), because each rung is what that axis looks like at that level: "flow at L2", "flow on rung 2" and "flow: 2/5" say the same thing. The team's level is the lowest rung across all its axes: the rung of the axis, or axes, at the floor. Why the lowest: a chain is as strong as its weakest link, and so is a team: what it shares stops where its environment gets stuck, that is, its lowest axis (information that doesn't flow, feedback that comes too late, time that runs out), never a person. The floor is where a move usually pays off most, and where AI amplifies the difficulties first. When the floor's move is out of the team's reach, a smaller step may come first (see *When several floor axes disagree*).
 - **Device** - one of the two things a lever can *be*: a rule, a ritual, a tool or a structure (e.g. ground rules, a retro, CI on every commit).
@@ -701,7 +701,7 @@ so the tool is built to evolve the same way it asks teams to.
 
 *(The **deep micro-2**: each axis's climb in its four rung-to-rung steps. For each step, the **move**, the **▲ opportunity** to seize, and the **▼ risk** (possible, not proven). All **modal**, directions and potentials, never verdicts or guarantees. Default to the macro; reach here only on request.)*
 
-**When you lay this out, open with the rung-to-rung ladder *picture* first** (the two sub-reads, the **level step** and the **axis step**, the templates under *Output*), *then* the steps below.
+**When you lay this out, open with the rung-to-rung ladder *picture* first** (the two sub-reads, the **level move** and the **axis move**, the templates under *Output*), *then* the steps below.
 
 #### 1. Three bounds
 - **L1→L2 -** *Move:* one visible act of leadership fallibility makes it safe to admit gaps. **▲** the team can finally name what it doesn't know. **▼** if the safety isn't real, admissions get punished and people re-hide.
