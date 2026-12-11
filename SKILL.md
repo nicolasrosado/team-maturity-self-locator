@@ -159,7 +159,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooling → resilient system
  L3 → L4   siloed → pooled and reviewed
-[L2 → L3]  fragmented → visible: make the work visible (e.g. pair, review, small PRs)   ● your move now
+[L2 → L3]  fragmented → visible: make the work visible (e.g. pair, review, ADRs)   ● your move now
              ▲ seize: private effort becomes shared, visible thinking
              ▼ watch: silos that merely share a backlog
  L1 → L2   fear → solo amplification
@@ -401,7 +401,7 @@ Not necessarily toxic, but everyone works alone; AI lets each person **shut them
 - **AI right now:** ▼ risk, it lets people withdraw into isolation (silos that happen to share a backlog); ▲ opportunity, pointed at pairing and reviewable work, the same speed turns private effort into shared, visible thinking.
 - **Hold (don't slide back to L1):** keep asking and offering help visible; normalize *"I'm stuck"*; protect a little slack so people aren't forced back into heads-down survival.
 - **The attitude that makes visibility stick:** visible work means *review*, i.e. feedback. Give it so it can be **received** (suggest, kind, *be impeccable with your word*) and take it without defensiveness (*don't take it personally*), or the new visibility triggers reactance and people retreat into silos. Safety opens the door; the attitude keeps it open.
-- **The one move → L3:** *make the work visible*, pair sessions, code review, a shared place where decisions and reasoning live. **Why it's worth it:** you stop re-learning what a teammate already knew, and the loneliness drops.
+- **The one move → L3:** *make the work visible*, e.g. pair sessions, code review, a shared place where decisions and reasoning live. **Why it's worth it:** you stop re-learning what a teammate already knew, and the loneliness drops.
 
 ### When the floor is L3 - Communicating but siloed
 The team *talks*, but the shared mental model is held only with whoever happens to be present.
@@ -409,7 +409,7 @@ The team *talks*, but the shared mental model is held only with whoever happens 
 - **What the team gains here:** it starts to *feel* like a team, less lonely, some shared context, faster unblocking.
 - **AI right now:** ▼ risk, it accelerates the scatter-gather problem (work fragments faster than it's gathered back); ▲ opportunity, channelled into durable, inclusive decisions (ADRs, breadcrumbs), the same volume becomes a shared record instead of scattered output.
 - **Hold (don't slide back to L2):** make a standing habit of writing decisions down and inviting the absent, so *"we talked about it"* doesn't quietly mean *"a few of us did."*
-- **The one move → L4:** *make decisions durable & inclusive*, ADRs / written decision records, breadcrumbs, a protected window to challenge before anything locks. **Why it's worth it:** nobody is overruled in a room they couldn't attend, and the knowledge stops evaporating overnight.
+- **The one move → L4:** *make decisions durable & inclusive*, e.g. ADRs / written decision records, breadcrumbs, a protected window to challenge before anything locks. **Why it's worth it:** nobody is overruled in a room they couldn't attend, and the knowledge stops evaporating overnight.
 
 ### When the floor is L4 - Pooling (sociable)
 The team actively **pools** its bounded rationality, and comprehension keeps pace with production.
@@ -931,7 +931,7 @@ note: paste this back next time to see what CHANGED (↗/→/↘) - for your tea
 === END WAYPOINT =============================================================
 
 === BR-LOCATOR PROPOSED ADR - a draft to decide on together, not a ready-made decision ===
-# ADR-DRAFT - 2026-07-03 - Proposed move: make feedback durable across time (ADRs + retro)
+# ADR-DRAFT - 2026-07-03 - Proposed move: make feedback durable across time
 Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 
 ## Context
