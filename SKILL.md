@@ -159,7 +159,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooling → resilient system
  L3 → L4   siloed → pooled and reviewed
-[L2 → L3]  fragmented → visible: make the work visible (pair + review + ADRs)   ● your move now
+[L2 → L3]  fragmented → visible: make the work visible (e.g. pair, review, small PRs)   ● your move now
              ▲ seize: private effort becomes shared, visible thinking
              ▼ watch: silos that merely share a backlog
  L1 → L2   fear → solo amplification
@@ -170,7 +170,7 @@ Then the **same step on a floor axis**, rung by rung (here Feedback, the engine;
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooled, fast → continuous, systemic
  L3 → L4   synchronous, partial → pooled, fast
-[L2 → L3]  trapped → synchronous: share it (pairing, review)   ● your move now
+[L2 → L3]  trapped → synchronous: share it (e.g. pairing, review)   ● your move now
              ▲ seize: faster correction
              ▼ watch: doesn't yet reach across time or the absent
  L1 → L2   feared/suppressed → trapped
