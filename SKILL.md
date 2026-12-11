@@ -204,7 +204,7 @@ At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep 
 
 **No third-party names in the artifacts.** The Snapshot, Waypoint and ADR travel into the team's own repos, so they carry **no speaker's or author's name**: describe each lever by what it is and how to run it, never by who presented, coined or credited it (no "presented by…", no "(Name, Talk #n)"). Credits stay in the conversation and in this skill.
 
-**In French, keep the corpus terms:** render *Move* as **Geste** (never *Mouvement*) and *Levers* as **Leviers**, in the ADR labels, its *Consequences* and the conversation ("le geste est un résultat, pas une action").
+**In French, keep the corpus terms:** render *Move* as **Geste** (never *Mouvement*), *Levers* as **Leviers**, *Practice* as **Pratique**, *Device* as **Dispositif** and *Behaviour* as **Comportement**, in the ADR labels, its *Consequences* and the conversation ("le geste est un résultat, pas une action").
 
 **Channel display vs saved artifact (this is the anti-repetition measure, keep the on-screen output short).** The **saved `.txt` file is the full artifact** (header + POSTURE verbatim + Waypoint + full ADR + footer): complete and valid per (a), it is the canonical thing that travels, so write it to a file with the export tool when the host has one, rather than dumping it into the chat. **In the chat channel, show only a lean preview, never the whole artifact:** (i) a **one-line frame** first, `A locator, not a grade - an environment / a culture, not a verdict; compare only to your own past self. The full Posture, usage/license terms and ADR notes are in the saved .txt.`; (ii) the **Waypoint block** (verbatim, it is the essential continuity data); (iii) the **ADR core** only, its `#` title, `Status`, `## Context`, `## Decision`, `## Why`, `## Consequences`, and the Owner / Review-date blanks; (iv) a **two-line ADR-notes summary** in place of the ADR's closing explainer block: `(Proposed draft, the team ratifies it: name an owner, set the review date, flip the Status. It is an experiment-commitment to TRY and REVIEW, never a score, target or KPI. Full notes in the saved file.)`. **Do NOT print inline** the snapshot header, the full POSTURE block, the ADR's full closing notes, or the usage/license footer, **offer them on request instead**, as **selectable options** (per the hand-back rule above), and **label each by the user's *need*, never by tool jargon** (adapt to the session language). Use plain, need-naming labels, and give each a short **hook (a why-it's-worth-it), not a flat descriptor**, so it invites exploration, such as **"Read the full Posture"** (*how to keep this a conversation you compare only to your own past self, not a grade or a target that dies the way story-point estimates did in water-scrum-fall*) for the POSTURE block, **"Am I allowed to use this with my team, or a client?"** (or *"What can I do with this Snapshot?"*) for the usage/license footer, and **"What's an ADR, and how do I use this one?"** for the ADR's closing explainer notes. **Never** offer them as *"show posture" / "show license" / "show ADR notes"*, those mean nothing to the user and no one will pick them. The one-line frame **must always precede the inline numbers** (never a bare Waypoint), which satisfies (a) on screen while the complete framing lives in the saved file.
 
@@ -286,7 +286,7 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move (where you're heading, and how you'll know it worked): <the move>.
+Move (where you're heading): <the move>.
 Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>.
 
 ## Why
@@ -372,6 +372,12 @@ https://github.com/nicolasrosado/team-maturity-self-locator#using-this-under-the
 - **ADR** - the proposed next move as a draft *decision record*; the team ratifies it (accept / change / drop), never emitted as decided.
 - **Trajectory** - the change read when a prior Snapshot is re-loaded (an arrow per axis + time elapsed), compared only to the team's own past self.
 - **Logbook** *(carnet de route)* - the running file where the team keeps its successive Snapshots: its history, a memory aid, not a report.
+- **Practice** - what a team does (pairing, TDD, retros).
+- **Lever** - a practice, a tool or a principle chosen to move a given axis. Some levers are not practices ("protecting capacity" is a principle, CINÉ a model); one practice can be a lever for several axes (pairing breaks isolation, shares the load and gives instant feedback).
+- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there.
+- **Device** - one of the two things a lever can *be*: a rule, a ritual, a tool or a structure (e.g. ground rules, a retro, CI on every commit).
+- **Behaviour** - the other: a norm or a way of acting that doesn't go through any tool or written rule (e.g. a leader saying "I was wrong" first, sharing the air). The most direct way to act on the culture, since it shows the new norm with no tool in between; but still an act, not yet the culture, which only changes when the act is repeated and taken up by others.
+- **Devices, culture or both** - what a lever *acts on*, not what it is. Culture is never what a lever is, only what it can act on: a team reaches its culture through devices and behaviours.
 
 ## Speak to the floor level (per-level cards)
 
@@ -939,7 +945,7 @@ whole profile.
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move (where you're heading, and how you'll know it worked): make feedback durable across time.
+Move (where you're heading): make feedback durable across time.
 Levers (what you'll actually try; one or two, to start with): (a) ADRs (short written decision records:
 context, decision, why, consequences); (b) a lightweight blameless retro on a
 regular cadence, with a protected window to challenge before decisions lock.
