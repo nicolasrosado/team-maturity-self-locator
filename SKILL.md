@@ -286,7 +286,7 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move (where you're heading): <the move>.
+Move (where you're heading): <the move: the result only, without the examples in brackets>.
 Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>.
 
 ## Why
@@ -374,7 +374,8 @@ https://github.com/nicolasrosado/team-maturity-self-locator#using-this-under-the
 - **Logbook** *(carnet de route)* - the running file where the team keeps its successive Snapshots: its history, a memory aid, not a report.
 - **Practice** - what a team does (pairing, TDD, retros).
 - **Lever** - a practice, a tool or a principle chosen to move a given axis; so any practice used to move an axis is a lever, but not every lever is a practice. Some levers are not practices ("protecting capacity" is a principle, CINÉ a model); one practice can be a lever for several axes (pairing breaks isolation, shares the load and gives instant feedback).
-- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there. The move can stay while the levers change: if one doesn't work, try another for the same move.
+- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there. The move can stay while the levers change: if one doesn't work, try another for the same move. The practices a move names in brackets are examples, to illustrate the result; the levers to start with come from the library of levers (practices, tools and principles whose main effect is on that axis).
+- **Lens and axis** - the same nine dimensions, seen two ways: a lens is the body of knowledge we read a team through (Clark's stages, Westrum, Team Topologies, Simon's bounds…); an axis is that lens turned into a 1-5 rating. Eight lenses, plus feedback, the engine, rated as a ninth axis: it is set apart because it is what makes the rest move (without it, a team can't see whether a move happened, nor learn from a lever); it runs across all the lenses. "The floor lens" and "the floor axis" mean the same thing.
 - **Device** - one of the two things a lever can *be*: a rule, a ritual, a tool or a structure (e.g. ground rules, a retro, CI on every commit).
 - **Behaviour** - the other: a norm or a way of acting that doesn't go through any tool or written rule (e.g. a leader saying "I was wrong" first, sharing the air). The most direct way to act on the culture, since it shows the new norm with no tool in between; but still an act, not yet the culture, which only changes when the act is repeated and taken up by others.
 - **Devices, culture or both** - what a lever *acts on*, not what it is. Culture is never what a lever is, only what it can act on: a team reaches its culture through devices and behaviours.
