@@ -1,6 +1,6 @@
 ---
 name: team-maturity-self-locator
-version: 1.4.0
+version: 1.5.0
 description: >
   Interactively locate a software team on the Bounded-Rationality Maturity Scale.
   Ask the user to rate their team on 9 axes (8 lenses + feedback), compute the level
@@ -12,7 +12,7 @@ description: >
 
 # Team Maturity Self-Locator (interactive)
 
-> **Version 1.4.0** - *living tool, continuously improved.* Your feedback shapes the next version (see the close). Part of the Bounded-Rationality practitioner suite (Nicolas Rosado). The right to make mistakes this work advocates for applies to its author too, constructive feedback on any inconsistency - including on the licensing, which I'm sharing a tool under for the first time - is warmly welcome. Please be indulgent: we're in **continuous improvement**, an honest attempt to help teams locate themselves and grow on the scale.
+> **Version 1.5.0** - *living tool, continuously improved.* Your feedback shapes the next version (see the close). Part of the Bounded-Rationality practitioner suite (Nicolas Rosado). The right to make mistakes this work advocates for applies to its author too, constructive feedback on any inconsistency - including on the licensing, which I'm sharing a tool under for the first time - is warmly welcome. Please be indulgent: we're in **continuous improvement**, an honest attempt to help teams locate themselves and grow on the scale.
 
 > **Install & run**, drop this folder into `~/.claude/skills/team-maturity-self-locator/`, then type `/team-maturity-self-locator` in Claude Code (or any Claude that loads skills). No setup; nothing leaves the conversation.
 
@@ -118,6 +118,7 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
   | The levers and the ADR's wording (context, options, why) | No | proposed by the model from the library of levers (remedy library) and what the team said; they can vary from one run to the next, it is a draft the team ratifies, changes or rejects |
 - Note **which axes sit at the floor** (often more than one), those are where to work.
 - Note any **sharp drop** between otherwise-high axes, that's a ceiling.
+- **The gap between devices and culture** (read it only when it shows). Compare the axes that lean clearly to the **culture** (2. Psychological safety, 8. Culture / Westrum) with those that lean clearly to the **devices** (4. Flow, 5. Team cognitive load); the other five lean both ways and stay out of this comparison. If asked why each axis leans where it does (the skill answers on its own, no need for the scale): **2. psychological safety** - what people dare say, without having to decide it each time (culture); **8. Westrum culture** - how information flows and how messengers are treated (culture); **4. flow** - process, limits on work-in-process, pipeline, queues (devices); **5. team cognitive load** - team boundaries, structure, interaction modes (devices); **1. three bounds** - information and time lean to devices (tools, deadlines), cognition to habits (both); **3. mental health** - stress depends on the load and on the team's culture (both, an outcome); **6. brown-out / burn-out** - meaning comes from the culture, load from the devices (both, an outcome); **7. shared mental model** - habits of sharing, and the supports that carry them, ADRs and documentation (both); **9. feedback** - tooled loops (CI) and a culture of giving and receiving feedback (both). A low score on a mixed axis doesn't say which side the difficulty comes from, which is why they stay out of the gap. Take the lower score on each side. Mention a gap **only if it is two rungs or more**, in one or two modal sentences, never a verdict: **devices ahead of the culture**, tools or rules put in place before the culture is ready can be emptied of their meaning (the green CI nobody looks at), so the next step may gain from working on the culture; **culture ahead of the devices**, the team is ready but its momentum may rest on willpower, so the next step may gain from putting it into a device the team owns (a ritual, a rule, a tool). When you name a gap, gloss each side in a few words, in the sentence itself: **culture** (psychological safety, Westrum: what people dare say, how information flows), **devices** (flow, team cognitive load: process, limits, pipeline, team boundaries); don't unroll the reasons for the mixed axes. Say nothing when the gap is smaller. It changes neither the level nor the move. **When a gap shows, prefer, among the levers that fit the floor, those that act on the side that lags**, and **always** say so in one line, whichever side lags; never exclude the others, and the move doesn't change. Levers are classified by **what they act on**, not by what they are: **culture** - ground rules / the Four Agreements, a visible act of leadership vulnerability, normalizing "I don't understand", blameless reviews, share the air, not shooting the messenger, fishbowl / mediation; **devices** - limiting work-in-process, small batches / trunk-based development (TBD) + feature toggles (TBD is one of MinimumCD's practices, which a team can adopt on its own first), Ship/Show/Ask, Value Stream Mapping, a walking skeleton, clear boundaries (ports & adapters, domain isolation), chosen collaboration modes, **MinimumCD** (the minimum technical baseline for continuous delivery: trunk-based development, CI on every commit, automated tests, one deployable and immutable artifact, the pipeline as the only path to production), context engineering, protecting capacity; **both** (a device that grows a culture) - pairing / mob, ADRs + breadcrumbs, retros, Event Storming / Example Mapping, a glossary / an ontology, learning hours, no-AI days, start-with-a-test / sociable tests, code review, the freed-time choice. (The personal mental-health tools stay out of this: they act on the person, not on the team.)
 
 ## Output (give all of this, briefly)
 
@@ -153,23 +154,23 @@ Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, a
  Culture (Westrum)       .    .    .   [4]   .
  Feedback (engine)       .   [2]   .    .    .   ◄ floor
 ```
-*By transition* has **two sub-reads**. First the **level step**, the team's actual next move on the ladder (drawn from the *per-level cards*):
+*By transition* has **two sub-reads**. First the **level move**, the team's actual next move on the ladder (drawn from the *per-level cards*):
 ```
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooling → resilient system
  L3 → L4   siloed → pooled and reviewed
-[L2 → L3]  fragmented → visible: make the work visible (pair + review + ADRs)   ● your move now
+[L2 → L3]  fragmented → visible: make the work visible (e.g. pair, review, ADRs)   ● your move now
              ▲ seize: private effort becomes shared, visible thinking
              ▼ watch: silos that merely share a backlog
  L1 → L2   fear → solo amplification
    ↓ overwhelming (▼ risk)
 ```
-Then the **same step on a floor axis**, rung by rung (here Feedback, the engine; rungs and ▲/▼ from *Migrating axis by axis* below):
+Then the **axis move** of a floor axis, rung by rung (here Feedback, the engine; rungs and ▲/▼ from *Migrating axis by axis* below):
 ```
    ↑ augmenting (▲ opportunity)
  L4 → L5   pooled, fast → continuous, systemic
  L3 → L4   synchronous, partial → pooled, fast
-[L2 → L3]  trapped → synchronous: share it (pairing, review)   ● your move now
+[L2 → L3]  trapped → synchronous: share it (e.g. pairing, review)   ● your move now
              ▲ seize: faster correction
              ▼ watch: doesn't yet reach across time or the absent
  L1 → L2   feared/suppressed → trapped
@@ -203,6 +204,8 @@ At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep 
 
 **No third-party names in the artifacts.** The Snapshot, Waypoint and ADR travel into the team's own repos, so they carry **no speaker's or author's name**: describe each lever by what it is and how to run it, never by who presented, coined or credited it (no "presented by…", no "(Name, Talk #n)"). Credits stay in the conversation and in this skill.
 
+**In French, keep the corpus terms:** render *Move* as **Geste** (never *Mouvement*), *Levers* as **Leviers**, *Practice* as **Pratique**, *Device* as **Dispositif**, *Behaviour* as **Comportement** and *rung* as **barreau** (not *échelon*, which reads as a grade, close to a level; apply this silently, never explain the word choice to the user), and render "you can't 'apply' <the move> directly" as "*<le geste>* n'est pas quelque chose qu'on applique tel quel" (never the calque « on ne peut pas appliquer … directement »), in the ADR labels, its *Consequences* and the conversation ("le geste est un résultat, pas une action").
+
 **Channel display vs saved artifact (this is the anti-repetition measure, keep the on-screen output short).** The **saved `.txt` file is the full artifact** (header + POSTURE verbatim + Waypoint + full ADR + footer): complete and valid per (a), it is the canonical thing that travels, so write it to a file with the export tool when the host has one, rather than dumping it into the chat. **In the chat channel, show only a lean preview, never the whole artifact:** (i) a **one-line frame** first, `A locator, not a grade - an environment / a culture, not a verdict; compare only to your own past self. The full Posture, usage/license terms and ADR notes are in the saved .txt.`; (ii) the **Waypoint block** (verbatim, it is the essential continuity data); (iii) the **ADR core** only, its `#` title, `Status`, `## Context`, `## Decision`, `## Why`, `## Consequences`, and the Owner / Review-date blanks; (iv) a **two-line ADR-notes summary** in place of the ADR's closing explainer block: `(Proposed draft, the team ratifies it: name an owner, set the review date, flip the Status. It is an experiment-commitment to TRY and REVIEW, never a score, target or KPI. Full notes in the saved file.)`. **Do NOT print inline** the snapshot header, the full POSTURE block, the ADR's full closing notes, or the usage/license footer, **offer them on request instead**, as **selectable options** (per the hand-back rule above), and **label each by the user's *need*, never by tool jargon** (adapt to the session language). Use plain, need-naming labels, and give each a short **hook (a why-it's-worth-it), not a flat descriptor**, so it invites exploration, such as **"Read the full Posture"** (*how to keep this a conversation you compare only to your own past self, not a grade or a target that dies the way story-point estimates did in water-scrum-fall*) for the POSTURE block, **"Am I allowed to use this with my team, or a client?"** (or *"What can I do with this Snapshot?"*) for the usage/license footer, and **"What's an ADR, and how do I use this one?"** for the ADR's closing explainer notes. **Never** offer them as *"show posture" / "show license" / "show ADR notes"*, those mean nothing to the user and no one will pick them. The one-line frame **must always precede the inline numbers** (never a bare Waypoint), which satisfies (a) on screen while the complete framing lives in the saved file.
 
 > **On `disagreements`:** capture where the team split most on a rung, and frame it as an **ambiguity to explore *together*, not a vote to settle** (the **Example Mapping** spirit: the team's own "red-card" questions, the implicit assumptions surfaced collectively). Divergence is the **signal**, not noise.
@@ -230,14 +233,33 @@ Each level is an environment / a culture, not a verdict. A low score is rarely t
 Suggest, never impose (reactance): a move to try, never a verdict to obey.
 This is a support for a conversation, not a score to report or a target to hit:
 compare the team only to itself over time (never to other teams). Where the team
-splits on a rung is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment a rung becomes a commitment or a status,
-it dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
+disagrees on which rung fits is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment reaching a rung becomes a commitment or a status,
+the conversation dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
 Never: no game points, badges, XP or leaderboards; don't rank teams against each
 other; don't tie the level to performance reviews, OKRs or incentives; don't
 promise fast progression (culture changes slowly); don't turn it into a score,
 target or status reported up to management. It is a locator, not a KPI - compare only to
 your own past self.
 (Shared under CC BY-NC-SA 4.0, (c) Nicolas Rosado - full usage terms in the "Usage & license" footer below. Please keep this spirit travelling with it.)
+=== END POSTURE ==============================================================
+```
+
+**In French, use this French POSTURE, word for word** (never translate the English one yourself; it has been reviewed, and a live translation drifts into calques):
+```
+=== POSTURE (à lire d'abord - OBLIGATOIRE ; une sortie sans ce bloc est invalide) ===
+Chaque niveau est un environnement / une culture, pas un verdict. Un score bas tient rarement aux personnes, le plus souvent à l'environnement : perte d'information entre les personnes, le temps et les passages de relais
+(le travail passé d'une personne ou d'une équipe à la suivante).
+Suggère, n'impose jamais (réactance) : un geste à essayer, jamais un verdict à subir.
+Ceci est un support de conversation, pas un score à reporter ni une cible à atteindre :
+compare l'équipe seulement à elle-même dans le temps (jamais à d'autres équipes). Là où l'équipe
+n'est pas d'accord sur le barreau qui lui correspond, c'est une ambiguïté à explorer ensemble, pas un vote à trancher : c'est le signal dont il faut parler. Dès qu'atteindre un barreau devient un engagement ou un statut,
+la conversation meurt comme sont mortes les estimations en points de story dans le water-scrum-fall (passées d'une conversation à un engagement).
+Jamais : pas de points de jeu, de badges, d'XP ni de classements ; ne classe pas les équipes entre
+elles ; ne relie pas le niveau aux entretiens de performance, aux OKR ni aux primes ; ne
+promets pas de progression rapide (la culture change lentement) ; n'en fais pas un score,
+une cible ou un statut reporté vers le management. C'est un repère, pas un KPI - compare seulement à
+ton propre passé.
+(Partagé sous CC BY-NC-SA 4.0, (c) Nicolas Rosado - conditions d'usage complètes dans le pied « Usage & licence » ci-dessous. Merci de garder cet esprit en voyage avec lui.)
 === END POSTURE ==============================================================
 ```
 
@@ -283,8 +305,8 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move: <the move>.
-Levers (one or two, to start with): <(a) ...; (b) ...>.
+Move (where you're heading): <the move: the result only, without the examples in brackets>.
+Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>.
 
 ## Why
 <the reasoning - why this move, what each lever brings on its own and together; the part the code can't carry>.
@@ -294,6 +316,12 @@ Levers (one or two, to start with): <(a) ...; (b) ...>.
 - What we give up (what the numbers won't show): <the trade-off - e.g. some immediate throughput, a slower week while the habit forms>.
 - You might keep it if: <a concrete signal it's helping>.
 - You might drop / adjust it if: <it fades by the review date>.
+- The move is a result, not an action: you can't "apply" <the move> directly;
+  the levers are the actions that lead to it. That's why you can adopt a single
+  lever (the chosen option) without changing the move, and if the levers don't
+  work, try others for the same move. At the review date, two separate
+  questions: did the move happen (<the move as a question, e.g. "is the work
+  now visible?">)? And for each lever you tried (<the levers>): keep, adjust or drop?
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter)
@@ -363,6 +391,14 @@ https://github.com/nicolasrosado/team-maturity-self-locator#using-this-under-the
 - **ADR** - the proposed next move as a draft *decision record*; the team ratifies it (accept / change / drop), never emitted as decided.
 - **Trajectory** - the change read when a prior Snapshot is re-loaded (an arrow per axis + time elapsed), compared only to the team's own past self.
 - **Logbook** *(carnet de route)* - the running file where the team keeps its successive Snapshots: its history, a memory aid, not a report.
+- **Practice** - what a team does (pairing, TDD, retros).
+- **Lever** - a practice, a tool or a principle chosen to move a given axis; so any practice used to move an axis is a lever, but not every lever is a practice. Some levers are not practices ("protecting capacity" is a principle, CINÉ a model); one practice can be a lever for several axes (pairing breaks isolation, shares the load and gives instant feedback).
+- **Move** - the step from one rung to the next on an axis (LX → LX+1); a result, not an action: the team applies the levers, the move says where it's heading, and at the review the team checks whether it got there. The move can stay while the levers change: if one doesn't work, try another for the same move. Two kinds: an **axis move**, one rung up on one axis (9 axes × 4 transitions, 36 in all, in *Migrating axis by axis* below), and a **level move**, the whole team moving to the next level, that is, to the next situation (one per transition, L1→L2 to L4→L5, 4 in all, *The one move → Lx* in the per-level cards; L5 has none, only *Keep growing*), which gathers what the floor axes' moves have in common. In the ADR, the move line carries one of the two: the level move when the floor axes point the same way, or one axis's move when a single axis holds the level down (or when the team picks one among several). The levers always come from the library of the floor axis, or axes. The practices a move names in brackets are examples, to illustrate the result; the levers to start with come from the library of levers (practices, tools and principles whose main effect is on that axis). So the levers proposed can differ from the examples in the move, and that's normal: an example shows what the result looks like, a lever is what to try first on that axis.
+- **Lens and axis** - the same nine dimensions, seen two ways: a lens is the body of knowledge we read a team through (Clark's stages, Westrum, Team Topologies, Simon's bounds…); an axis is that lens turned into a 1-5 rating. Eight lenses, plus feedback, the engine, rated as a ninth axis: it is set apart because it is what makes the rest move (without it, a team can't see whether a move happened, nor learn from a lever); it runs across all the lenses. "The floor lens" and "the floor axis" mean the same thing.
+- **Level and rung** - a level names the whole team's **situation**: what its environment and its culture add up to (L1-L5), set by the floor axis; a rung is a position on one axis, rated 1 to 5. Rungs carry the level names (L1-L5), because each rung is what that axis looks like at that level: "flow at L2", "flow on rung 2" and "flow: 2/5" say the same thing. The team's level is the lowest rung across all its axes: the rung of the axis, or axes, at the floor. Why the lowest: a chain is as strong as its weakest link, and so is a team: what it shares stops where its environment gets stuck, that is, its lowest axis (information that doesn't flow, feedback that comes too late, time that runs out), never a person. The floor is where a move usually pays off most, and where AI amplifies the difficulties first. When the floor's move is out of the team's reach, a smaller step may come first (see *When several floor axes disagree*).
+- **Device** - one of the two things a lever can *be*: a rule, a ritual, a tool or a structure (e.g. ground rules, a retro, CI on every commit).
+- **Behaviour** - the other: a norm or a way of acting that doesn't go through any tool or written rule (e.g. a leader saying "I was wrong" first, sharing the air). The most direct way to act on the culture, since it shows the new norm with no tool in between; but still an act, not yet the culture, which only changes when the act is repeated and taken up by others.
+- **Devices, culture or both** - what a lever *acts on*, not what it is. Culture is never what a lever is, only what it can act on: a team reaches its culture through devices and behaviours.
 
 ## Speak to the floor level (per-level cards)
 
@@ -384,7 +420,7 @@ Not necessarily toxic, but everyone works alone; AI lets each person **shut them
 - **AI right now:** ▼ risk, it lets people withdraw into isolation (silos that happen to share a backlog); ▲ opportunity, pointed at pairing and reviewable work, the same speed turns private effort into shared, visible thinking.
 - **Hold (don't slide back to L1):** keep asking and offering help visible; normalize *"I'm stuck"*; protect a little slack so people aren't forced back into heads-down survival.
 - **The attitude that makes visibility stick:** visible work means *review*, i.e. feedback. Give it so it can be **received** (suggest, kind, *be impeccable with your word*) and take it without defensiveness (*don't take it personally*), or the new visibility triggers reactance and people retreat into silos. Safety opens the door; the attitude keeps it open.
-- **The one move → L3:** *make the work visible*, pair sessions, code review, a shared place where decisions and reasoning live. **Why it's worth it:** you stop re-learning what a teammate already knew, and the loneliness drops.
+- **The one move → L3:** *make the work visible*, e.g. pair sessions, code review, a shared place where decisions and reasoning live. **Why it's worth it:** you stop re-learning what a teammate already knew, and the loneliness drops.
 
 ### When the floor is L3 - Communicating but siloed
 The team *talks*, but the shared mental model is held only with whoever happens to be present.
@@ -392,7 +428,7 @@ The team *talks*, but the shared mental model is held only with whoever happens 
 - **What the team gains here:** it starts to *feel* like a team, less lonely, some shared context, faster unblocking.
 - **AI right now:** ▼ risk, it accelerates the scatter-gather problem (work fragments faster than it's gathered back); ▲ opportunity, channelled into durable, inclusive decisions (ADRs, breadcrumbs), the same volume becomes a shared record instead of scattered output.
 - **Hold (don't slide back to L2):** make a standing habit of writing decisions down and inviting the absent, so *"we talked about it"* doesn't quietly mean *"a few of us did."*
-- **The one move → L4:** *make decisions durable & inclusive*, ADRs / written decision records, breadcrumbs, a protected window to challenge before anything locks. **Why it's worth it:** nobody is overruled in a room they couldn't attend, and the knowledge stops evaporating overnight.
+- **The one move → L4:** *make decisions durable & inclusive*, e.g. ADRs / written decision records, breadcrumbs, a protected window to challenge before anything locks. **Why it's worth it:** nobody is overruled in a room they couldn't attend, and the knowledge stops evaporating overnight.
 
 ### When the floor is L4 - Pooling (sociable)
 The team actively **pools** its bounded rationality, and comprehension keeps pace with production.
@@ -482,7 +518,7 @@ decision locks. (The full statement battery lives in the self-locator's axis-#2 
 
 **Name why people go silent, and treat it as a prerequisite.** Two *rational* forces keep people quiet: **imposter syndrome** (the gap between what you can do and what you think you should know widens when the AI seems to "know everything") and Crozier's *defensiveness is a rational read of personal risk, not bad faith* (the observer's side: resist the **fundamental attribution error**, Ross, and read the **situation**, not the person's character; that's **bounded rationality turned on other people**). And the *risk* people read is rarely disciplinary, it's the **personal** risk of speaking up, which we're all wired to protect against. So the real work is lowering that risk, not just removing formal penalties. Since the stages, and the scale, are cumulative, **clearing this gates the climb**: a team can't move up while *"I don't understand this"* stays unsayable. So when it blocks the floor, **propose lowering that risk as the prerequisite move** (inclusion/learner), with empathy, lower the risk, don't push. **For a group already in conflict**, reset the field first: **ground rules** (assume best intentions; share the air; hard on the work, kind to the person), the **Four Agreements** (Ruiz, *don't take it personally*), and a **facilitated fishbowl / mediation** (*The Power of Strangers*, Keohane).
 
-This is one slice of a larger principle: **the skill draws its concrete moves from the ebook's full toolbox**, start-with-a-test, small steps, TBD, pairing/mob, sociable tests, learning hours, katas, no-AI days, breadcrumbs, ADRs, the CINÉ stress model & graduated exposure, the 5-/2-minute rules, proposing the lever that fits the floor lens. Locate first, then offer the matching lever(s).
+This is one slice of a larger principle: **the skill draws its concrete moves from the ebook's full toolbox**, start-with-a-test, small steps, trunk-based development (TBD), pairing/mob, sociable tests, learning hours, katas, no-AI days, breadcrumbs, ADRs, the CINÉ stress model & graduated exposure, the 5-/2-minute rules, proposing the lever that fits the floor lens. Locate first, then offer the matching lever(s).
 
 ## Optional zooms for other floor axes
 
@@ -499,7 +535,7 @@ Once the floor is located, **suggest** (never impose) the lever(s) from the eboo
 1. **Three bounds**, *information*: ADRs / breadcrumbs, context engineering (deliberately curating what context the agent and team see), a shared glossary, or at its most formal an **ontology** (the domain's concepts and their relations, written down so people and agents reason from the same ones; presented by Bernadin Namoano, CraftCode Episode 1); *cognition*: small steps, small reviewable diffs, ports & adapters to isolate, **avoid premature optimization** (YAGNI; stay close to the code to catch it early, or as Lopez puts it, *more close to the decisions taken inside the code*); *time*: the 5-/2-minute rules, protect capacity, last responsible moment. These levers act on both sides at once: they **bound the agent** (the context it reads, the size of its batches, the traces it restarts from) and **widen the team** (what everyone can see, what reviewers can still understand, what survives interruptions and turnover). That is why the scale measures the team side and proposes the next move there.
 2. **Psychological safety**, ground rules, the Four Agreements, fishbowl / mediation (for conflict); a visible act of leadership vulnerability; normalize *"I don't understand"*; a weekly learning hour. In our reading, a newcomer learns fastest when they can **try and fail without risk**: a technical safety net (tests, CI/CD, a QA loop) **and** a team that doesn't discourage exploration; the net makes *learner* safety concrete and shortens a junior's *time-to-autonomy* (the signal Julie Baillon proposes for juniors). *(Imposter syndrome → name it; Burns' cognitive distortions.)* And safety is built **gradually**, the way *graduated exposure* builds tolerance: step by step, through the small everyday moments that let it grow. Regular pairing is one of them: Steven Diamante (CraftCode Podcast Episode 5) notes that most of the people met in mob sessions already pair daily, so there was never a jump from *"totally siloed developers"* straight to mobbing; in our reading, working together regularly lowers the cost of breaking the ice and makes initiative and participation easier in mob sessions and learning hours, which in turn build safety gradually and durably. Use it both to **hold** a level and to **climb** one (and note: remote/hybrid quietly removes those informal moments, so the culture has to supply them deliberately).
 3. **Mental health**, the **CINÉ** stress model + graduated exposure, the wheel of emotions, control-based strategies, diaphragmatic breathing; break isolation with pairing/mob; **and, as a personal complement, offer it when isolation shows up, a *third place* (Oldenburg): invite reconnection through a craft community, meetup or dojo, deliberate friction against the AI-era *isolation trap* (easier to ask the AI than a teammate); it favours the human connection AI erodes** (personal, optional, never imposed); no judgment. *(Sources: CINÉ → **Lupien / CESH** (glossed below); cognitive distortions → **David Burns**; control-based coping → **Lazarus & Folkman**; the wheel of emotions, graduated exposure and diaphragmatic breathing are established clinical tools. Full per-tool sourcing in the ebook; the ebook's *The isolation trap* goes deeper.)*
-4. **Flow / value stream**, look at the *whole* value stream (not the keyboard), for instance with a **Value Stream Mapping** (map the work end to end, spot the waiting and the waste, shorten the lead time; from Lean, presented by Yoan Thirion, CraftCode Episode 6); small batches, TBD + feature toggles, Ship/Show/Ask, a walking skeleton; limit work-in-process.
+4. **Flow / value stream**, look at the *whole* value stream (not the keyboard), for instance with a **Value Stream Mapping** (map the work end to end, spot the waiting and the waste, shorten the lead time; from Lean, presented by Yoan Thirion, CraftCode Episode 6); small batches, trunk-based development (TBD) + feature toggles, Ship/Show/Ask, a walking skeleton; limit work-in-process.
 5. **Team cognitive load**, clear boundaries (ports & adapters, domain isolation), deliberate collaboration modes, pairing/mob to share the load.
 6. **Brown-out / burn-out**, protect meaning and capacity; learning hours, no-AI days; **reclaim** the time AI frees, and let the **team decide** how to spend it (the **freed-time choice**, acceleration vs automation: produce more / do it better / take time back; Jevons paradox / Tom DeMarco); control-based strategies.
 7. **Shared mental model** *(informed by Stepanović; cognitive and intent debt, Storey)*, ADRs + breadcrumbs (capture the *why*), pairing/mob, sociable tests (express behaviour), a maintained glossary; **collaborative modeling workshops** to build the model together, **Event Storming** (Alberto Brandolini: the business process told through its domain events, with domain experts, product and developers in the same room) and **Example Mapping** (both presented by Yoan Thirion, CraftCode Episode 6); question the *why* before coding. (The **Knowledge Silos** anti-pattern, *Beyond MinimumCD*, Bryan Finster, names the same L2 failure: understanding trapped in one head; the cure is the same, pair/mob, ADRs, a shared model.)
@@ -684,7 +720,7 @@ so the tool is built to evolve the same way it asks teams to.
 
 *(The **deep micro-2**: each axis's climb in its four rung-to-rung steps. For each step, the **move**, the **▲ opportunity** to seize, and the **▼ risk** (possible, not proven). All **modal**, directions and potentials, never verdicts or guarantees. Default to the macro; reach here only on request.)*
 
-**When you lay this out, open with the rung-to-rung ladder *picture* first** (the two sub-reads, the **level step** and the **axis step**, the templates under *Output*), *then* the steps below.
+**When you lay this out, open with the rung-to-rung ladder *picture* first** (the two sub-reads, the **level move** and the **axis move**, the templates under *Output*), *then* the steps below.
 
 #### 1. Three bounds
 - **L1→L2 -** *Move:* one visible act of leadership fallibility makes it safe to admit gaps. **▲** the team can finally name what it doesn't know. **▼** if the safety isn't real, admissions get punished and people re-hide.
@@ -705,14 +741,14 @@ so the tool is built to evolve the same way it asks teams to.
 - **L4→L5 -** *Move:* protect by design, learning hours, no-AI days, respect the ceiling. **▲** sustainable belonging; juniors grow. **▼** "no arrived", capacity must keep being defended (watch *brain fry*).
 
 #### 4. Flow / value stream
-- **L1→L2 -** *Move:* make individual work move (tooling, autonomy). **▲** momentum and speed return. **▼** volume can masquerade as value (busy ≠ faster).
-- **L2→L3 -** *Move:* make work visible (pair, review, small PRs). **▲** less re-learning, faster unblocking. **▼** work can jam at hand-offs; AI piles inventory (scatter-gather).
-- **L3→L4 -** *Move:* match production to comprehension (limit WIP, durable decisions). **▲** work flows to *done*, review keeps pace. **▼** slips back to busy-but-stuck if WIP isn't capped.
+- **L1→L2 -** *Move:* make individual work move (e.g. tooling, autonomy). **▲** momentum and speed return. **▼** volume can masquerade as value (busy ≠ faster).
+- **L2→L3 -** *Move:* make work visible (e.g. pair, review, small PRs). **▲** less re-learning, faster unblocking. **▼** work can jam at hand-offs; AI piles inventory (scatter-gather).
+- **L3→L4 -** *Move:* match production to comprehension (e.g. limit WIP, durable decisions). **▲** work flows to *done*, review keeps pace. **▼** slips back to busy-but-stuck if WIP isn't capped.
 - **L4→L5 -** *Move:* optimize the whole stream for value not volume (steering, not speed). **▲** speed hits the real constraint (the team points AI at where work actually waits, review, tests, deployment, understanding what the customer needs, instead of writing still more code, so a change reaches *done* sooner instead of the review queue growing faster). **▼** Jevons rebound, freed time silently re-spent as more output; and in mob + AI, **collective waiting**: while the agent runs for ten minutes or an hour, five people end up waiting, attention scatters and the team can slide back a level (James Herr's team, AI Agents Montréal Talk #20, counters it by splitting into pairs to walk multiple paths, *plate spinning* other agent instances (keeping several agent runs going in parallel, like a juggler keeping plates spinning), and watching for *AI smells* in the output).
 
 #### 5. Team cognitive load (Team Topologies)
 - **L1→L2 -** *Move:* acknowledge load, stop pretending it's free. **▲** overload becomes visible. **▼** load may just get dumped on individuals (silos, high bus factor).
-- **L2→L3 -** *Move:* share load (pairing, ad-hoc help). **▲** knowledge spreads, bus factor drops. **▼** collaboration stays reactive and undeliberate.
+- **L2→L3 -** *Move:* share load (e.g. pairing, ad-hoc help). **▲** knowledge spreads, bus factor drops. **▼** collaboration stays reactive and undeliberate.
 - **L3→L4 -** *Move:* choose interaction modes deliberately (collaboration, X-as-a-service, facilitating), time-boxed. **▲** load is intentional, not heroic. **▼** permanent collaboration exhausts; modes left "on" drain capacity.
 - **L4→L5 -** *Move:* organize around **bounded contexts**, clear ownership, fewer cross-team dependencies (Josian Chevalier); isolate the domain with a maintained DDD glossary (Paul Hammond, AI Agents Montréal Talk #13). **▲** sustainable load, fewer perpetual blocks. **▼** boundaries can calcify and the model drift into **obsolescence** if never revisited, watch for a *model tension* (an early signal the model is stretched past its coherence, Julien Topçu & Josian Chevalier); and note the renewal cost is as much **organizational** (renegotiating scopes and ownership across teams, who decides, who arbitrates) as technical, which is exactly why teams skip it and slide back.
 
@@ -720,11 +756,11 @@ so the tool is built to evolve the same way it asks teams to.
 - **L1→L2 -** *Move:* reduce acute harm, protect a little slack. **▲** the drain slows. **▼** heads-down survival still erodes meaning.
 - **L2→L3 -** *Move:* reconnect, visible help, some shared context. **▲** meaning starts returning. **▼** fragile, slides back without held habits.
 - **L3→L4 -** *Move:* restore via belonging and shared ownership. **▲** capacity and meaning recover. **▼** recovery rides on motivation, not yet systems.
-- **L4→L5 -** *Move:* protect by systems (learning hours, no-AI days, the freed-time choice). **▲** sustainable, restored. **▼** complacency, the ceiling must keep being respected (the *brain fry* signal).
+- **L4→L5 -** *Move:* protect by systems (e.g. learning hours, no-AI days, the freed-time choice). **▲** sustainable, restored. **▼** complacency, the ceiling must keep being respected (the *brain fry* signal).
 
 #### 7. Shared mental model (cognitive, knowledge, intent debt)
 - **L1→L2 -** *Move:* start externalizing anything. **▲** understanding begins to exist outside one head. **▼** it can still stay trapped per-individual (silent debt).
-- **L2→L3 -** *Move:* share among the present (pairing, talk). **▲** comprehension gets cross-checked. **▼** lost across time zones and to the absent.
+- **L2→L3 -** *Move:* share among the present (e.g. pairing, talk). **▲** comprehension gets cross-checked. **▼** lost across time zones and to the absent.
 - **L3→L4 -** *Move:* pool it, the team holds the model; "I don't understand this" is sayable. **▲** an agent becomes one voice, not the verdict. **▼** entropy without rituals.
 - **L4→L5 -** *Move:* make it living, ADRs/breadcrumbs kept current, intent debt paid down, and the model itself **renewed, not reused by default**. **▲** collective knowledge survives people and AI. **▼** the model slides into **entropy** (a slow drift into incoherence) when reused by default. The early-warning **pattern that detects the drift** is a *model tension*, a structural signal the model is stretched past its coherence, telling you it may be time to **shape a new model** (Julien Topçu & Josian Chevalier's *model-tension heuristics*; it's also a **feedback** signal, axis #9). The open governance questions stay live, *when* to renew, *how*, and **who decides or arbitrates** across teams (the renewal cost is as much organizational as technical). *A start of an answer* (their *heuristics*): the tension signals are mostly **socio-technical**, which only works if the team **recognizes its system as socio-technical**, software being fundamentally sociotechnical, not just technical (Duncan Brown, AI Agents Montréal Talk #6); an org that sees only code never spots them. They surface in code, conversations, processes and workarounds, so the **team that feels the coupling raises it with a body of evidence** (distributed detection, a *who* and a *when*), and you test the *how* with **safe-to-fail experiments** before the costly change (Rebecca Wirfs-Brock & Mathias Verraes). It's **maturity-dependent**: questioning a model and experimenting collectively needs *challenger* safety and experimentation capacity, so below L4/L5 the move is to **build that maturity first**.
 
@@ -736,17 +772,17 @@ so the tool is built to evolve the same way it asks teams to.
 
 #### 9. Feedback (the engine)
 - **L1→L2 -** *Move:* make feedback safe to give at all. **▲** loops start to exist. **▼** feedback stays trapped in individuals.
-- **L2→L3 -** *Move:* share it synchronously (pairing, review). **▲** faster correction. **▼** doesn't reach across time or the absent.
-- **L3→L4 -** *Move:* pool and speed it (review + ADRs, retros). **▲** loops shorten and widen. **▼** can become cargo-cult, green but verifying nothing.
-- **L4→L5 -** *Move:* build it into the system (tests, CI, living docs, retros). **▲** continuous, systemic, short-and-wide. **▼** vigilance against cargo-cult feedback never ends.
+- **L2→L3 -** *Move:* share it synchronously (e.g. pairing, review). **▲** faster correction. **▼** doesn't reach across time or the absent.
+- **L3→L4 -** *Move:* pool and speed it (e.g. review + ADRs, retros). **▲** loops shorten and widen. **▼** can become cargo-cult, green but verifying nothing.
+- **L4→L5 -** *Move:* build it into the system (e.g. tests, CI, living docs, retros). **▲** continuous, systemic, short-and-wide. **▼** vigilance against cargo-cult feedback never ends.
 
 ## Explainers - the framing behind each axis
 
 When the user says **"explain [axis]"**, draw on the matching note below (in their language, ~4-6 lines, enough to understand and rate, not a lecture). When they say **"explain [lever]"** (e.g. *breadcrumbs, ADRs, 5-/2-minute rules, last responsible moment, ground rules, the Four Agreements*), draw on ***How to run the levers, operational*** above (the concrete how-to), same length, plain language. When they ask what **"environment"** or **"culture"** means, or why a level is **not a verdict**, use **Environment, culture, actors** below. For **ground rules; the Four Agreements; the collaborative posture**, a **fuller, ebook-depth explainer** lives in *Prerequisites for collaborative work* below, use it when the team wants the full picture, not just the one-line gloss. For **the freed-time choice** specifically, draw on its dedicated section ***Name the choice when time is freed*** (accelerate vs automate; the Jevons paradox / rebound effect; Tom DeMarco's counter; the team decides: produce more / do it better / reclaim it), it's a principle, not a how-to. When the user asks about a **specific level on an axis** (e.g. *"what does «ad-hoc collaboration» mean for team cognitive load?"*), explain **that rung concretely**, what it looks like day-to-day, and what the next rung up adds. For the authoritative wording of any of the **45 cells** (9 axes × 5 levels), **draw on the embedded matrix above** (*The matrix, every rung, axis by axis*): every cell is written out there, each axis closes with its *To climb →* direction, and the rung-to-rung **▲ opportunity / ▼ risk** lives in the *Migrating axis by axis* micro view. Quote or condense the matching cell to fit the question rather than inventing one, and keep it **modal** (*an environment / a culture, not a verdict*). That makes **every column value explainable**, not just the axis as a whole. (The same matrix lives in full in the *Bounded-Rationality Maturity Scale* and the *self-locator* if a team wants the source.) **When it's genuinely useful, you may point to the source**, *"the ebook / the white paper goes deeper on this, if you ever want it"*, but **once, and without pushing**: the work is a gift, not a funnel, and people who are interested will go on their own (the same *reactance* you respect everywhere else). (See *Based on, and worth reading in full* below.)
 
-**Posture (read first).** Each level is an **environment / a culture, not a verdict**. A low score is *rarely the people*, usually the environment: **information loss** across people, time and handoffs. Crozier: defensiveness is a *rational* read of personal risk, not bad faith. And **suggest, never impose**, reactance: people push back when their freedom feels restricted, so offer a move to *try*, never a verdict to obey. And it's a **support for a conversation, not a score to report or a target to hit**: compare the team **only to itself over time** (never to other teams), and treat **disagreement on a rung as the signal** to talk about, the moment a rung becomes a commitment or a status, it dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment). *(This skill is shared under **CC BY-NC-SA**, if you adapt it, please keep this spirit travelling with it.)*
+**Posture (read first).** Each level is an **environment / a culture, not a verdict**. A low score is *rarely the people*, usually the environment: **information loss** across people, time and handoffs. Crozier: defensiveness is a *rational* read of personal risk, not bad faith. And **suggest, never impose**, reactance: people push back when their freedom feels restricted, so offer a move to *try*, never a verdict to obey. And it's a **support for a conversation, not a score to report or a target to hit**: compare the team **only to itself over time** (never to other teams), and treat **disagreement on which rung fits as the signal** to talk about; the moment reaching a rung becomes a commitment or a status, the conversation dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment). *(This skill is shared under **CC BY-NC-SA**, if you adapt it, please keep this spirit travelling with it.)*
 
-**Environment, culture, actors (what a level is made of).** A level is what two things add up to in a given situation: the **environment** (the organizational devices: rules, structures, tools, deadlines, objectives and evaluation) and the **culture** (the habits, norms and unspoken assumptions the team shares without having to decide them each time). A third sphere keeps them moving: the **actors**, each playing a rational strategy within the constraints they face. Will belongs to the actors, not to the environment or the culture, which is why a level, describing those two, is never a verdict on people's will or worth. Each sphere answers a need: the culture, the group's need for cohesion; the devices, the need to coordinate everyone's actions; and the actors' strategies arise because neither can ever be complete; each sphere acts on the other two (Alexandre-Bailly et al., 2016; the actors' rational strategies from Crozier & Friedberg, 1977). The rest is our reading. The nine axes read these spheres, and the level is the lowest axis, never an average: excellent tooling does not make up for a culture of fear. How the team relates to both, level by level: **endured** (L1), **ignored** (L2), **tended in places** (L3), **cultivated by willpower** (L4: the practice gives way at the first deadline), **cultivated by the system** (L5: devices carry the culture, the culture keeps the devices alive, and it holds when a carrier leaves). The two often drift apart: devices ahead of the culture get emptied of meaning (a CI imposed on a fearful team stays green but verifies nothing), and a culture ahead of its environment wears out those who absorb the shock. Influence runs both ways, and the loop changes sign as the team climbs: vicious at L1-L2 (punitive devices feed fear, fear pushes people around the devices), fragile at L3-L4 (it turns when someone pushes it), self-sustaining at L5. Devices change fast but can be worked around; culture moves slowly but runs deep (Alexandre-Bailly et al.), which is why, lower down, cultural levers come first. **AI is a device**, the fastest one, and its effect depends on the culture it lands on: on a culture of fear it is the extreme case of a device ahead of the culture, diverted and speeding up the fear; carried by a generative culture, it amplifies the team's judgment. That is why every level has its fork, read from where the team stands (▼ AI amplifies the level's weaknesses, the team sinks deeper or slides back; ▲ if seized, it amplifies its strengths and opens the way to the next level), and the culture, with what the team chooses to feed, decides which branch wins. It is also why a level never judges people: reading behavior through the situation rather than the person avoids the **fundamental attribution error** (Ross, 1977, via Alexandre-Bailly et al.), the reflex of blaming someone's character while underestimating their situation, a shortcut that itself comes from bounded rationality (we simplify in order to act).
+**Environment, culture, actors (what a level is made of).** A level is what two things add up to in a given situation: the **environment** (the organizational devices: rules, structures, tools, deadlines, objectives and evaluation) and the **culture** (the habits, norms and unspoken assumptions the team shares without having to decide them each time). A third sphere keeps them moving: the **actors**, each playing a rational strategy within the constraints they face. In organizational-behaviour terms, the environment is the team's **formal** organization (rules, performance and control tools, HR practices, information systems, the premises); the culture, together with the actors' strategies, is its **informal** organization (after Alexandre-Bailly et al., 2016). A level reads both: what is written down, and what is lived. Will belongs to the actors, not to the environment or the culture, which is why a level, describing those two, is never a verdict on people's will or worth. Each sphere answers a need: the culture, the group's need for cohesion; the devices, the need to coordinate everyone's actions; and the actors' strategies arise because neither can ever be complete; each sphere acts on the other two (Alexandre-Bailly et al., 2016; the actors' rational strategies from Crozier & Friedberg, 1977). The rest is our reading. The nine axes read these spheres, and the level is the lowest axis, never an average: excellent tooling does not make up for a culture of fear. How the team relates to both, level by level: **endured** (L1), **ignored** (L2), **tended in places** (L3), **cultivated by willpower** (L4: the practice gives way at the first deadline), **cultivated by the system** (L5: devices carry the culture, the culture keeps the devices alive, and it holds when a carrier leaves). The two often drift apart: devices ahead of the culture get emptied of meaning (a CI imposed on a fearful team stays green but verifies nothing), and a culture ahead of its environment wears out those who absorb the shock. Influence runs both ways, and the loop changes sign as the team climbs: vicious at L1-L2 (punitive devices feed fear, fear pushes people around the devices), fragile at L3-L4 (it turns when someone pushes it), self-sustaining at L5. Devices change fast but can be worked around; culture moves slowly but runs deep (Alexandre-Bailly et al.), which is why, lower down, cultural levers come first. **AI is a device**, the fastest one, and its effect depends on the culture it lands on: on a culture of fear it is the extreme case of a device ahead of the culture, diverted and speeding up the fear; carried by a generative culture, it amplifies the team's judgment. That is why every level has its fork, read from where the team stands (▼ AI amplifies the level's weaknesses, the team sinks deeper or slides back; ▲ if seized, it amplifies its strengths and opens the way to the next level), and the culture, with what the team chooses to feed, decides which branch wins. It is also why a level never judges people: reading behavior through the situation rather than the person avoids the **fundamental attribution error** (Ross, 1977, via Alexandre-Bailly et al.), the reflex of blaming someone's character while underestimating their situation, a shortcut that itself comes from bounded rationality (we simplify in order to act).
 
 **1. Three bounds (information, cognition, time, Herbert Simon).** Bounded rationality: no reasoner, human or AI, can know and process everything a perfect decision needs. Three limits: **information** (you only see a fraction; you don't know what you don't know), **cognition** (limited capacity to hold complexity at once), **time** (limited time to think). A team's real craft is to **pool** these, share info, combine minds, protect time, keeping a *shared mental model* alive faster than the work fragments it. AI *moves* the bounds: it relaxes production but **tightens** comprehension, review and shared understanding → the human becomes the new bottleneck.
 
@@ -880,8 +916,8 @@ Each level is an environment / a culture, not a verdict. A low score is rarely t
 Suggest, never impose (reactance): a move to try, never a verdict to obey.
 This is a support for a conversation, not a score to report or a target to hit:
 compare the team only to itself over time (never to other teams). Where the team
-splits on a rung is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment a rung becomes a commitment or a status,
-it dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
+disagrees on which rung fits is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment reaching a rung becomes a commitment or a status,
+the conversation dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
 Never: no game points, badges, XP or leaderboards; don't rank teams against each
 other; don't tie the level to performance reviews, OKRs or incentives; don't
 promise fast progression (culture changes slowly); don't turn it into a score,
@@ -914,7 +950,7 @@ note: paste this back next time to see what CHANGED (↗/→/↘) - for your tea
 === END WAYPOINT =============================================================
 
 === BR-LOCATOR PROPOSED ADR - a draft to decide on together, not a ready-made decision ===
-# ADR-DRAFT - 2026-07-03 - Proposed move: make feedback durable across time (ADRs + retro)
+# ADR-DRAFT - 2026-07-03 - Proposed move: make feedback durable across time
 Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 
 ## Context
@@ -930,8 +966,8 @@ whole profile.
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
-Move: make feedback durable across time.
-Levers (one or two, to start with): (a) ADRs (short written decision records:
+Move (where you're heading): make feedback durable across time.
+Levers (what you'll actually try; one or two, to start with): (a) ADRs (short written decision records:
 context, decision, why, consequences); (b) a lightweight blameless retro on a
 regular cadence, with a protected window to challenge before decisions lock.
 
@@ -952,6 +988,13 @@ Each lever alone already helps; together, the loop reaches across time.
   concrete thing to try.
 - You might drop / adjust it if: the ADRs go unread (box-ticking) or the retro
   fades by the review date.
+- The move is a result, not an action: you can't "apply" *make feedback durable
+  across time* directly; the levers are the actions that lead to it. That's why
+  you can adopt a single lever (the chosen option) without changing the move,
+  and if the levers don't work, try others for the same move. At the review
+  date, two separate questions: does feedback now last across time (do
+  decisions stop getting re-litigated)? And for each lever you tried (ADRs,
+  the blameless retro): keep, adjust or drop?
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter, ~2026-10-03)
