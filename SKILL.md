@@ -8,6 +8,7 @@ description: >
   self-assessment, or a non-judgmental "how healthy is our team and what do we do next"
   diagnostic. Built on Nicolas Rosado's original framework.
 license: CC BY-NC-SA 4.0 (see LICENSE and NOTICE)
+allowed-tools: Read
 metadata:
   version: "1.6.0"
 ---
