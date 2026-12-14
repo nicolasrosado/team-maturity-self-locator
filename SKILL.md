@@ -31,7 +31,7 @@ shape of the team decides whether AI augments or overwhelms.
 
 ## Files and when to read them
 
-This skill is a folder: this file is the core (how to run a session, the nine axes, the scoring, the corrections that always apply, the glossary); the rest lives in local files, **read each one with the Read tool at the moment it is needed**, never all at once and never from the web. Paths are relative to this skill's folder.
+This skill is a folder: this file is the core (how to run a session, the nine axes, the scoring, the corrections that always apply, the glossary); the rest lives in local files, **read each one with the Read tool at the moment it is needed**, never all at once and never from the web. Paths are relative to this skill's folder. Read each file **whole, with the Read tool**; don't search it with Grep or Glob (they are not allowed here, and a few matching lines lose the explanation around them).
 
 | When | Read |
 |---|---|
@@ -128,6 +128,8 @@ A full session walks this path, **locate, never grade**:
 ## Gotchas - corrections that always apply
 
 *Lines added because the model got these wrong in earlier versions; keep them in mind before writing anything, in the conversation and in the artifacts.*
+
+**Read the reference files whole.** When the table above sends you to a file, read it in full with the Read tool; don't search it with Grep or Glob (they are not allowed here, and a few matching lines lose the explanation around them).
 
 **No third-party names in the artifacts.** The Snapshot, Waypoint and ADR travel into the team's own repos, so they carry **no speaker's or author's name**: describe each lever by what it is and how to run it, never by who presented, coined or credited it (no "presented by…", no "(Name, Talk #n)"). Credits stay in the conversation and in this skill.
 
