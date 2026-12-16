@@ -71,6 +71,16 @@ experiment, never a verdict. No setup, no account, **nothing leaves the conversa
 - Suggests 1 to 2 **levers** matched to the floor (drawn from the companion ebook's toolbox).
 - Stays **non-judgmental**: it's the *environment*, not the people; suggest, never impose.
 
+## How this skill is tested
+
+A skill is text that a model executes, so it is checked by watching it run, not by rereading it. Every change to `SKILL.md` or its files goes through **before / after runs**: the same recorded prompts (opening a session, full Snapshots in English and French, explanations, edge cases) run on the current version, then on the changed one, with the same model, and the two are compared. It is close to *characterization testing* on legacy code: the current behaviour is pinned down before anything is touched.
+
+**What is checked:** the same answers give the same level and the same floor; the POSTURE is reproduced word for word (the French one in French); no third-party names inside the Snapshot, Waypoint and ADR, which travel into the team's own repos as the record of its decisions (credits stay where they belong: in the conversation, in the skill and in the companion documents); the move and the levers fit the floor; the corpus vocabulary holds. When a run shows a defect, a short *corrective* line is added to the skill, then a targeted set of runs checks the fix, plus non-regression runs.
+
+**What it is not:** an automated harness. The runs are launched and compared by hand (helped by a small script for the measurable criteria), and a person also runs real sessions, because the runs read the text but don't see the screen.
+
+**Example, version 1.6.0:** the skill was split into a core and files read on demand (*progressive disclosure*), with nothing added and nothing rewritten. Measured on 29 prompts, 3 runs each, before and after: about **-42% in cost** (down to about -77% on short questions), with the same levels, floors and POSTURE. One defect was caught along the way (the model searched the files instead of reading them, and lost part of an explanation); one corrective line fixed it.
+
 ## Requirements
 
 Claude with skills support (e.g. Claude Code). No other dependencies.
