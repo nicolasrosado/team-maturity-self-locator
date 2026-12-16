@@ -3,6 +3,15 @@
 All notable changes to the `team-maturity-self-locator` skill are recorded here.
 The skill line is versioned independently from the research-suite documents.
 
+## [1.6.0] - 2026-12
+
+Lighter to load, same behaviour. The skill is split into a core and files read on demand (progressive disclosure): nothing is added, nothing is rewritten. Same assessment, same level rule, same Snapshot and Waypoint format (v1): a Snapshot saved with 1.5.x loads unchanged.
+
+- **A core and files read on demand**: `SKILL.md` now holds how to run a session, the nine axes, the scoring, the corrections that always apply and the glossary (about 9,000 tokens instead of about 43,000). The per-level cards, the matrix, the levers, the explainers, the license terms, the Snapshot template and the example output moved, unchanged, to `references/` and `assets/`, read with the Read tool only when the session needs them; a table at the top of `SKILL.md` says which file to read when.
+- **About half the cost, same relevance**: measured on the same 29 prompts, 3 runs each, before and after: about -42% overall, -64 to -77% on short questions (a question about the scale no longer loads the whole instrument), -6 to -31% on a full Snapshot, at the price of a few seconds (a full session now reads its files in a few steps). The posture is still reproduced word for word, and the same answers give the same levels and floors.
+- **Gotchas**: the corrections that always apply (no third-party names in the artifacts, the French corpus terms, read the reference files whole) are grouped in one section of the core.
+- **Install the whole folder**: since the skill now reads its own files, clone, copy or link the whole folder, not only `SKILL.md` (README updated). The frontmatter grants `allowed-tools: Read`, so the skill reads its files without a permission prompt; the version moved to `metadata`, as the Agent Skills specification describes.
+
 ## [1.5.0] - 2026-12
 
 Reading the gap between a team's devices and its culture, a clearer ADR for the team that receives it, and the corpus vocabulary made explicit. Same level rule, same Waypoint format (v1). Backward-compatible: a Snapshot saved with 1.4.x loads unchanged.

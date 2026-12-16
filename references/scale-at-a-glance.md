@@ -1,0 +1,17 @@
+<!-- team-maturity-self-locator, the scale at a glance. Read from SKILL.md: only if the user picks "map the scale first". Moved verbatim from SKILL.md v1.5.0 (progressive disclosure, v1.6.0). -->
+
+## The scale at a glance - *offer at the open; give only on request*
+
+If they want it, show this **map of the scale**, a 5-level **ladder** you **climb**, bottom = *overwhelming / risk*, top = *augmenting / opportunity* (the same fork as *Augmenting or Overwhelming?*), one line per rung:
+
+```
+   ↑ augmenting (▲ opportunity)
+ L5  Resilient learning organization - the system carries the discipline; failure breeds inquiry
+ L4  Pooling (sociable) - work is shared and reviewed; "we missed it together, not one person"
+ L3  Communicating but siloed - decisions are visible and written down, but knowledge still clusters
+ L2  Solo amplification (fragmented) - everyone works alone; AI lets each shut themselves in longer
+ L1  Fear / toxic - blame, silence, hidden mistakes; messengers get shot
+   ↓ overwhelming (▼ risk)
+```
+
+Then say you'll walk the **9 axes** (lenses) one at a time, rate each **1-5**, and the **level = the lowest axis** (the floor). The **full 45-cell matrix is embedded in this skill**, so **offer to lay it out inline** if they want the whole grid (say *"want the full 45-cell matrix, right here?"*, a lambda user won't know it's available otherwise); the **visual** version, the 9-axis radar / heatmap, lives in the *self-locator* and *scale* PDFs (free at https://nicolasrosado.github.io/aiagents-montreal/research/bounded-rationality/), point there only for the visuals. The **per-level cards** are embedded too (by *level*: what each rung gains, its AI risk / opportunity right now, and how to hold it, see *Speak to the floor level* below), so **offer those inline the same way** for a *by-level* view, not just the floor's card (a lambda user won't know it's available otherwise). And the **axis-by-axis migration** is embedded too (each axis's four rung-to-rung steps, each with its **▲ opportunity to seize / ▼ risk to watch**, see *Migrating axis by axis* below), so **offer that as well** for the *by-step* view. *(So three deep views are on request, all embedded (none PDF-only): **① the 45-cell matrix** by axis × level (the grid, authoritative wording per cell); **② the per-level cards** by level (what each rung gains, its AI ▲/▼, how to hold, the one move up); **③ the axis-by-axis migration** by transition (each rung-to-rung step with its **▲ opportunity to seize / ▼ risk to watch**).)* **In each view, bracket where the user is** so they see the *same* position three ways, exactly as in the *self-locator* worked example: `[Lx]` on the ladder (*by level*); `[n]` on each axis's rung across the grid, with `◄ floor` on the lowest (*by axis × level*); and `[Lx → Ly]` on the step they are about to climb, with its ▲/▼ (*by transition*). **And whenever you actually lay one of the three views out, open with its ASCII picture first** (the same drawing style as the *map of the scale* above, and as the scale / self-locator PDFs), *then* the words: *by axis × level* → the **compact matrix table** (the content, for the full 45-cell view) or the **nine-lens grid** with `[n]` (a team's position); *by transition* → the rung-to-rung ladder; *by level* → the five-rung map. Draw an **illustrative** version (a floor at L2, like the templates under *Output* below) while exploring; **bracket the user's real position** once it is known. Keep it ~30 seconds, then start.

@@ -6,7 +6,7 @@
 > team on the **Bounded-Rationality Maturity Scale** (Nicolas Rosado) and suggests the single
 > highest-leverage next move. A *living tool*, continuously improved.
 
-**Skill command:** `/team-maturity-self-locator` - **Version 1.5.0** - Free gift to the community (**CC BY-NC-SA 4.0**)
+**Skill command:** `/team-maturity-self-locator` - **Version 1.6.0** - Free gift to the community (**CC BY-NC-SA 4.0**)
 
 > This repository is the **canonical source of truth** for the skill.
 
@@ -23,29 +23,33 @@ self-locator). Everything lives here:
 
 ## Install
 
-The skill is a single file. Place it so it sits at:
+The skill is a **folder**: `SKILL.md` (the core) plus `references/` and `assets/`, which the skill
+reads only when a session needs them. Install the **whole folder**, so it sits at:
 
 ```
-~/.claude/skills/team-maturity-self-locator/SKILL.md
+~/.claude/skills/team-maturity-self-locator/
+├── SKILL.md
+├── references/
+└── assets/
 ```
 
-For example:
+The simplest way is to clone it there directly (a `git pull` in that folder then picks up new versions):
 
 ```bash
-git clone https://github.com/<your-account>/team-maturity-self-locator.git
-mkdir -p ~/.claude/skills/team-maturity-self-locator
-cp team-maturity-self-locator/SKILL.md ~/.claude/skills/team-maturity-self-locator/
+git clone https://github.com/nicolasrosado/team-maturity-self-locator.git ~/.claude/skills/team-maturity-self-locator
 ```
 
-To stay in sync with updates, you can symlink instead of copying:
+Or keep the clone elsewhere and link the whole folder:
 
 ```bash
-mkdir -p ~/.claude/skills/team-maturity-self-locator
-ln -sf "$(pwd)/team-maturity-self-locator/SKILL.md" ~/.claude/skills/team-maturity-self-locator/SKILL.md
-# then `git pull` in the repo picks up new versions automatically
+git clone https://github.com/nicolasrosado/team-maturity-self-locator.git
+ln -s "$(pwd)/team-maturity-self-locator" ~/.claude/skills/team-maturity-self-locator
 ```
 
-*(Only `SKILL.md` is loaded by Claude.)*
+*(Claude loads `SKILL.md` at launch, and reads the files in `references/` and `assets/` only when a
+session needs them; the skill grants itself `allowed-tools: Read`, so this happens without a permission
+prompt. **Since 1.6.0, don't copy `SKILL.md` alone**: without the two folders next to it, the skill can't
+write the Team Maturity Snapshot.)*
 
 ## Run
 
