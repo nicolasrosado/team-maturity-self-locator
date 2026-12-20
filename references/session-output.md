@@ -19,6 +19,7 @@
    ↓ overwhelming (▼ risk)
 ```
   The full 9-axis **radar / heatmap** lives in the *self-locator* / *scale* PDF (https://nicolasrosado.github.io/aiagents-montreal/research/bounded-rationality/), point there for the visual.
+- **The read-out is a long block** (see *Let a long block be read before asking* in SKILL.md): end it with the plain *continue* line only; offer these next steps with the picker at the next turn.
 - **Offer the same position two other ways** at the close (a lambda user won't know they're there); say e.g. *"want to see the same read by axis × level, or by transition?"*, then render it inline with **their own numbers**, using these embedded templates (shown with a floor at L2):
 
 *By axis × level*, the nine-lens grid, each axis's rung bracketed `[n]`, the floor(s) marked `◄`:
