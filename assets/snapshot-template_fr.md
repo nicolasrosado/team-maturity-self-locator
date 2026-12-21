@@ -52,14 +52,17 @@ Statut : PROPOSÉ (brouillon - l'équipe décide ensemble : accepter, modifier o
 <une lecture, pas un verdict : le plancher, et pourquoi il plafonne tout le profil>.
 
 ## Options envisagées
-- <le geste proposé, avec ses un ou deux leviers>
-- <un départ plus petit : un seul levier (dire lequel), ou une alternative réaliste>
-- Ne rien changer pour l'instant
+1. <le geste proposé, avec ses un ou deux leviers>
+2. <un départ plus petit : un seul levier (dire lequel), ou une alternative réaliste>
+3. Ne rien changer pour l'instant
 (Deux ou trois options évitent que la première idée cadre tout le débat ; l'équipe peut n'adopter qu'un seul des leviers.)
 
 ## Décision - l'expérimentation proposée (à confirmer ensemble)
 Geste (là où vous allez) : <le geste : le résultat seulement, sans les exemples entre parenthèses>.
-Leviers (ce que vous essaierez concrètement ; un ou deux, pour commencer) : <(a) ... ; (b) ...>.
+Leviers (ce que vous essaierez concrètement ; un ou deux, pour commencer) :
+  (a) <le premier levier, avec ce qu'il veut dire en une ligne> ;
+  (b) <le second levier, s'il y en a un>.
+  (One lever per line, letters (a), (b): never number them, the numbers 1-3 belong to the options. Don't print this line.)
 
 ## Pourquoi
 <le raisonnement : pourquoi ce geste, ce que chaque levier apporte seul et ensemble ; la part que le code ne porte pas>.
@@ -78,13 +81,13 @@ Leviers (ce que vous essaierez concrètement ; un ou deux, pour commencer) : <(a
 
 Porteur (nommé par l'équipe) : ______
 Date de revue (fixée par l'équipe) : ______   # horizon suggéré : la prochaine séance de l'outil (~1 trimestre)
-Option choisie (remplie par l'équipe quand le statut change) : ______
+Option choisie (1, 2 ou 3, parmi les options envisagées ; remplie par l'équipe quand le statut change) : ______
 
 Ceci est une suggestion du Team Maturity Self-Locator, pas une décision. Elle ne devient réelle que lorsque
 l'équipe l'accepte : passez alors le statut à « Accepté / En essai » et remplissez l'option choisie
 (l'équipe peut n'adopter qu'un seul des leviers). Suggérer, jamais imposer.
-Si l'équipe la refuse, passez le statut à « Rejeté », indiquez « Ne rien changer pour l'instant » comme
-option choisie, et gardez le fichier avec sa raison en une ligne : refuser est une issue normale, et cette
+Si l'équipe la refuse, passez le statut à « Rejeté », indiquez l'option 3, « Ne rien changer pour l'instant »,
+comme option choisie, et gardez le fichier avec sa raison en une ligne : refuser est une issue normale, et cette
 trace évite que la même idée soit reproposée, par une nouvelle personne ou par un agent IA, sans son historique.
 Le désaccord pendant la décision est sain : c'est l'occasion de lever l'ambiguïté ensemble et de renforcer
 la collaboration ; pouvoir exprimer un désaccord sans risque est un signe de sécurité psychologique.

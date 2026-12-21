@@ -82,14 +82,17 @@ Status: PROPOSED (draft - the team decides together: accept, change, or drop)
 <a reading, not a verdict: the floor + why it caps the whole profile>.
 
 ## Considered options
-- <the proposed move, with its one or two levers>
-- <a smaller start: one lever only (say which), or one realistic alternative>
-- Change nothing for now
+1. <the proposed move, with its one or two levers>
+2. <a smaller start: one lever only (say which), or one realistic alternative>
+3. Change nothing for now
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
 Move (where you're heading): <the move: the result only, without the examples in brackets>.
-Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>.
+Levers (what you'll actually try; one or two, to start with):
+  (a) <the first lever, with what it means in one line>;
+  (b) <the second lever, if any>.
+  (One lever per line, letters (a), (b): never number them, the numbers 1-3 belong to the options. Don't print this line.)
 
 ## Why
 <the reasoning - why this move, what each lever brings on its own and together; the part the code can't carry>.
@@ -108,11 +111,11 @@ Levers (what you'll actually try; one or two, to start with): <(a) ...; (b) ...>
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter)
-Chosen option (filled in by the team when the status changes): ______
+Chosen option (1, 2 or 3, from the considered options; filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
 accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
-If the team declines it, change Status to "Rejected", fill in "Change nothing for now" as the chosen option, and keep the file with its reason
+If the team declines it, change Status to "Rejected", fill in option 3, "Change nothing for now", as the chosen option, and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity

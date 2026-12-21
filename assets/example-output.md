@@ -74,16 +74,17 @@ reaches the absent is thin. Feedback is the engine, so this floor caps the
 whole profile.
 
 ## Considered options
-- Both levers: ADRs + a lightweight blameless retro (the proposed move)
-- One lever only, to start smaller: ADRs, or the retro (say which)
-- Change nothing for now
+1. Both levers: ADRs + a lightweight blameless retro (the proposed move)
+2. One lever only, to start smaller: ADRs, or the retro (say which)
+3. Change nothing for now
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
 Move (where you're heading): make feedback durable across time.
-Levers (what you'll actually try; one or two, to start with): (a) ADRs (short written decision records:
-context, decision, why, consequences); (b) a lightweight blameless retro on a
-regular cadence, with a protected window to challenge before decisions lock.
+Levers (what you'll actually try; one or two, to start with):
+  (a) ADRs (short written decision records: context, decision, why, consequences);
+  (b) a lightweight blameless retro on a regular cadence, with a protected window
+      to challenge before decisions lock.
 
 ## Why
 The live/in-the-room loops already work; what's thin is the loop across TIME
@@ -112,11 +113,11 @@ Each lever alone already helps; together, the loop reaches across time.
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter, ~2026-10-03)
-Chosen option (filled in by the team when the status changes): ______
+Chosen option (1, 2 or 3, from the considered options; filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
 accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
-If the team declines it, change Status to "Rejected", fill in "Change nothing for now" as the chosen option, and keep the file with its reason
+If the team declines it, change Status to "Rejected", fill in option 3, "Change nothing for now", as the chosen option, and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity
