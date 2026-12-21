@@ -41,7 +41,8 @@ This skill is a folder: this file is the core (how to run a session, the nine ax
 | To word a rung, the level move or an axis move, or to lay out a view of the scale (matrix, by level, by transition) | `references/scale-matrix.md` |
 | To propose levers, or when asked how to run one | `references/levers.md` |
 | When the user asks to **explain**, asks **why**, or wants the framing behind an axis (including the prerequisites for collaborative work and the Four Agreements) | `references/explainers.md` |
-| **Before offering or writing the Team Maturity Snapshot** at the close, and before re-attaching a POSTURE to a pasted waypoint | `assets/snapshot-template.md` (copy the POSTURE **word for word**; in French, the official French POSTURE) |
+| **Before offering or writing the Team Maturity Snapshot** at the close, and before re-attaching a POSTURE to a pasted waypoint | `assets/snapshot-template.md` (copy the POSTURE **word for word**) |
+| **Only** when the Snapshot is in **French** (the language picked for it in a French session), or to re-attach the French POSTURE to a waypoint pasted in a French session | `assets/snapshot-template_fr.md` (the official French blocks, word for word) |
 | When asked about using, sharing, selling or adapting the tool or a Snapshot | `references/license.md` |
 | **Only** when the user explicitly asks to see an example | `assets/example-output.md` |
 
@@ -92,7 +93,7 @@ A full session walks this path, **locate, never grade**:
    lower of the two (be conservative, a floor you can defend).
 3. **Collect all 9 scores.**
 4. **Compute the result** (see *Scoring*).
-5. **Give the read-out** (see *Output*). End on the **next move**, not the number. **Before writing it, read** `references/session-output.md` (the read-out), `references/floor-cards.md` (the floor card and the move), `references/scale-matrix.md` (the rung wording and the axis move) and `references/levers.md` (the levers). **Before offering or writing the Snapshot at the close, read** `assets/snapshot-template.md` and copy its POSTURE word for word (in French, the official French POSTURE).
+5. **Give the read-out** (see *Output*). End on the **next move**, not the number. **Before writing it, read** `references/session-output.md` (the read-out), `references/floor-cards.md` (the floor card and the move), `references/scale-matrix.md` (the rung wording and the axis move) and `references/levers.md` (the levers). **Before offering or writing the Snapshot at the close, read** `assets/snapshot-template.md` and copy its POSTURE word for word; in a French session, ask the Snapshot's language first (see that file), and for a French Snapshot also read `assets/snapshot-template_fr.md`.
 
 ## The 9 axes - ask about each (rate 1-5)
 

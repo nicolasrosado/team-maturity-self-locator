@@ -8,6 +8,8 @@ At the close, **offer** to hand the team a **Team Maturity Snapshot** they keep 
 
 > **On `disagreements`:** capture where the team split most on a rung, and frame it as an **ambiguity to explore *together*, not a vote to settle** (the **Example Mapping** spirit: the team's own "red-card" questions, the implicit assumptions surfaced collectively). Divergence is the **signal**, not noise.
 
+**The Snapshot's language (French sessions only).** In a **French** session, before writing the Snapshot, ask once, as its own selectable choice (never stacked with another question): *« Dans quelle langue voulez-vous le Snapshot ? Cela dépend des équipes et des entreprises : la langue de l'équipe n'est pas toujours celle de son code et de ses dépôts. »*, options **Français** / **English**. The answer sets the language of the **whole** Snapshot (header, POSTURE, ADR, footer): **Français** → the official French blocks of `assets/snapshot-template_fr.md`; **English** → the English blocks below, unchanged. The conversation itself stays in French. If the user already said which language they want, don't ask, use it. In an **English** session, don't ask: the Snapshot is in English. Either way, the `=== ... ===` markers, `ADR-DRAFT` and the waypoint keys stay in English.
+
 **(1) SNAPSHOT HEADER, at the very top (names the artifact + lists what's inside):**
 ```
 === TEAM MATURITY SNAPSHOT (format v1) =======================================
@@ -33,8 +35,8 @@ This is a support for a conversation, not a score to report or a target to hit:
 compare the team only to itself over time (never to other teams). Where the team
 disagrees on which rung fits is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment reaching a rung becomes a commitment or a status,
 the conversation dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
-Never: no game points, badges, XP or leaderboards; don't rank teams against each
-other; don't tie the level to performance reviews, OKRs or incentives; don't
+To keep the conversation alive and honest, never use game points, badges, XP or leaderboards;
+don't rank teams against each other; don't tie the level to performance reviews, OKRs or incentives; don't
 promise fast progression (culture changes slowly); don't turn it into a score,
 target or status reported up to management. It is a locator, not a KPI - compare only to
 your own past self.
@@ -42,24 +44,7 @@ your own past self.
 === END POSTURE ==============================================================
 ```
 
-**In French, use this French POSTURE, word for word** (never translate the English one yourself; it has been reviewed, and a live translation drifts into calques):
-```
-=== POSTURE (à lire d'abord - OBLIGATOIRE ; une sortie sans ce bloc est invalide) ===
-Chaque niveau est un environnement / une culture, pas un verdict. Un score bas tient rarement aux personnes, le plus souvent à l'environnement : perte d'information entre les personnes, le temps et les passages de relais
-(le travail passé d'une personne ou d'une équipe à la suivante).
-Suggère, n'impose jamais (réactance) : un geste à essayer, jamais un verdict à subir.
-Ceci est un support de conversation, pas un score à reporter ni une cible à atteindre :
-compare l'équipe seulement à elle-même dans le temps (jamais à d'autres équipes). Là où l'équipe
-n'est pas d'accord sur le barreau qui lui correspond, c'est une ambiguïté à explorer ensemble, pas un vote à trancher : c'est le signal dont il faut parler. Dès qu'atteindre un barreau devient un engagement ou un statut,
-la conversation meurt comme sont mortes les estimations en points de story dans le water-scrum-fall (passées d'une conversation à un engagement).
-Jamais : pas de points de jeu, de badges, d'XP ni de classements ; ne classe pas les équipes entre
-elles ; ne relie pas le niveau aux entretiens de performance, aux OKR ni aux primes ; ne
-promets pas de progression rapide (la culture change lentement) ; n'en fais pas un score,
-une cible ou un statut reporté vers le management. C'est un repère, pas un KPI - compare seulement à
-ton propre passé.
-(Partagé sous CC BY-NC-SA 4.0, (c) Nicolas Rosado - conditions d'usage complètes dans le pied « Usage & licence » ci-dessous. Merci de garder cet esprit en voyage avec lui.)
-=== END POSTURE ==============================================================
-```
+**In French, use the official French blocks of `assets/snapshot-template_fr.md`** (header, POSTURE, ADR, footer, word for word; never translate the English ones yourself: a live translation drifts into calques and mixes English and French labels). Read that file only when the Snapshot is in French.
 
 **(3) The waypoint, re-ingestible next time (`date` required):**
 ```
@@ -144,9 +129,10 @@ lead, or whoever the team recognizes) settles it, and the ADR records that decis
 an option to unblock, not a hierarchy imposed.
 New to ADRs? An ADR is a short record of a decision and its WHY, so the team
 remembers and can revisit it later - a memory, not a contract.
-This ADR does NOT break the tool's rule against scores, boards and KPIs: that rule is
-about the NUMBER (your level) - you never turn the measure into a target (Goodhart's trap:
-once a measure becomes a target, it stops measuring anything). The ADR measures
+This ADR does NOT break the rule the Team Maturity Self-Locator sets for your level: never
+turn it into a score, a leaderboard or a KPI. That rule is about the NUMBER - you never turn
+the measure into a target (Goodhart's trap: once a measure becomes a target, it stops
+measuring anything). The ADR measures
 NOTHING, and it must stay that way: it only traces a decision to act.
 So this is an EXPERIMENT-commitment, not a result-commitment: the team commits to
 TRYING it and REVIEWING on the date above - not to hitting a number or a deadline.
