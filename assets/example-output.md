@@ -32,8 +32,8 @@ This is a support for a conversation, not a score to report or a target to hit:
 compare the team only to itself over time (never to other teams). Where the team
 disagrees on which rung fits is an ambiguity to explore together, not a vote to settle, the signal to talk about. The moment reaching a rung becomes a commitment or a status,
 the conversation dies the way story-point estimates did in water-scrum-fall (turned from a conversation into a commitment).
-Never: no game points, badges, XP or leaderboards; don't rank teams against each
-other; don't tie the level to performance reviews, OKRs or incentives; don't
+To keep the conversation alive and honest, never use game points, badges, XP or leaderboards;
+don't rank teams against each other; don't tie the level to performance reviews, OKRs or incentives; don't
 promise fast progression (culture changes slowly); don't turn it into a score,
 target or status reported up to management. It is a locator, not a KPI - compare only to
 your own past self.
@@ -74,16 +74,17 @@ reaches the absent is thin. Feedback is the engine, so this floor caps the
 whole profile.
 
 ## Considered options
-- Both levers: ADRs + a lightweight blameless retro (the proposed move)
-- One lever only, to start smaller: ADRs, or the retro (say which)
-- Change nothing for now
+1. Both levers: ADRs + a lightweight blameless retro (the proposed move)
+2. One lever only, to start smaller: ADRs, or the retro (say which)
+3. Change nothing for now
 (Two or three options keep the first idea from framing the whole debate; the team may adopt only one of the levers.)
 
 ## Decision - the proposed experiment (to confirm together)
 Move (where you're heading): make feedback durable across time.
-Levers (what you'll actually try; one or two, to start with): (a) ADRs (short written decision records:
-context, decision, why, consequences); (b) a lightweight blameless retro on a
-regular cadence, with a protected window to challenge before decisions lock.
+Levers (what you'll actually try; one or two, to start with):
+  (a) ADRs (short written decision records: context, decision, why, consequences);
+  (b) a lightweight blameless retro on a regular cadence, with a protected window
+      to challenge before decisions lock.
 
 ## Why
 The live/in-the-room loops already work; what's thin is the loop across TIME
@@ -112,11 +113,11 @@ Each lever alone already helps; together, the loop reaches across time.
 
 Owner (named by the team): ______
 Review date (set by the team): ______   # suggested horizon: next re-locate (~1 quarter, ~2026-10-03)
-Chosen option (filled in by the team when the status changes): ______
+Chosen option (1, 2 or 3, from the considered options; filled in by the team when the status changes): ______
 
 This is a suggestion from the Team Maturity Self-Locator, not a decision. It becomes real only when the team
 accepts it - then change Status to "Accepted / Trying" and fill in the chosen option (the team may adopt only one of the levers). Suggest, never impose.
-If the team declines it, change Status to "Rejected", fill in "Change nothing for now" as the chosen option, and keep the file with its reason
+If the team declines it, change Status to "Rejected", fill in option 3, "Change nothing for now", as the chosen option, and keep the file with its reason
 in one line: rejecting is a normal outcome, and the record stops the same idea from
 being proposed again, by a newcomer or an AI agent, without its history.
 Disagreement while deciding is healthy - an opportunity to clarify the ambiguity
@@ -129,9 +130,10 @@ lead, or whoever the team recognizes) settles it, and the ADR records that decis
 an option to unblock, not a hierarchy imposed.
 New to ADRs? An ADR is a short record of a decision and its WHY, so the team
 remembers and can revisit it later - a memory, not a contract.
-This ADR does NOT break the tool's rule against scores, boards and KPIs: that rule is
-about the NUMBER (your level) - you never turn the measure into a target (Goodhart's trap:
-once a measure becomes a target, it stops measuring anything). The ADR measures
+This ADR does NOT break the rule the Team Maturity Self-Locator sets for your level: never
+turn it into a score, a leaderboard or a KPI. That rule is about the NUMBER - you never turn
+the measure into a target (Goodhart's trap: once a measure becomes a target, it stops
+measuring anything). The ADR measures
 NOTHING, and it must stay that way: it only traces a decision to act.
 So this is an EXPERIMENT-commitment, not a result-commitment: the team commits to
 TRYING it and REVIEWING on the date above - not to hitting a number or a deadline.

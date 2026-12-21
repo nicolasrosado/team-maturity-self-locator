@@ -26,6 +26,15 @@ When the user says **"explain [axis]"**, draw on the matching note below (in the
 
 **9. ↻ Feedback (the engine).** Bounded rationality is the problem of *not knowing what you don't know*, and **feedback is the only way to find out**. Every practice on the scale is a feedback loop: a test (seconds), pairing (instant), review and ADRs (across people and time). Climbing the scale *is* **shortening and widening** your loops. Beware **cargo-cult feedback**, a green test that checks nothing: the loop *looks* closed but learns nothing.
 
+**Why the POSTURE's "never" list (the rules against points, rankings and KPIs).** Each of them pushes a team to answer what suits it rather than what it lives, and then the level stops saying where the team stands:
+- **game points, badges, XP, leaderboards** turn the tool into a game, and people play to win, not to locate themselves;
+- **ranking teams against each other** triggers the defensive reflex, and each team rates itself up;
+- **tying the level to performance reviews, OKRs or incentives** gives someone a personal stake in inflating the number;
+- **promising fast progression** creates pressure to *show* a climb;
+- **making it a target or a status reported upward** is Goodhart's trap: once a measure becomes a target, it stops measuring anything.
+
+In all these cases the answers stop being honest, and the conversation dies next. The rules keep it **alive and honest**.
+
 ## Prerequisites for collaborative work - ground rules & the Four Agreements (full explainer)
 
 When asked to go deep on **ground rules**, **the Four Agreements**, or the **collaborative posture** behind pairing/mobbing, draw on this (the ebook's *Prerequisites for collaborative work*, condensed, enough to explain in full without the ebook).

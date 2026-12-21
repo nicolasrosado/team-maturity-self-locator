@@ -3,6 +3,16 @@
 All notable changes to the `team-maturity-self-locator` skill are recorded here.
 The skill line is versioned independently from the research-suite documents.
 
+## [1.7.0] - 2026-12
+
+A Snapshot fully in French when the team wants it, a new view of the team's position, and the screen no longer hidden by the next question. Same assessment, same level rule, same Waypoint format (v1): a Snapshot saved with 1.6.x loads unchanged.
+
+- **A long block is read before the next question**: a picker opens over the conversation and could hide what was just shown (the map of the scale was hidden by the "who is answering?" question). After a long block (the map, the matrix, the per-level cards, the axis-by-axis migration, the read-out, the Snapshot), the turn now ends with one plain line, *say **continue** when you're ready*, and the next question comes, with its picker, at the next turn. Short turns (an axis and its five rungs) keep their picker. The read-out's line names what comes next.
+- **The Snapshot in French, word for word**: in a French session, the skill asks once which language the Snapshot should be in (*a team's language isn't always the language of its code and repositories*), French or English; the answer sets the whole Snapshot. In French, the header, the POSTURE, the ADR (every label and every note) and the usage and license footer are official French blocks, copied word for word instead of translated live, which mixed English and French labels. They live in their own file, `assets/snapshot-template_fr.md`, read only for a French Snapshot: an English session never loads them. The `=== ... ===` markers, `ADR-DRAFT` and the Waypoint keys stay in English, so any Snapshot reloads. The French Snapshot addresses the team as *vous*.
+- **A fourth view, on request: Level and rungs (zoom)**: the text equivalent of the scale's level-and-rung figure. The team's level on the left, its rung on each of the nine axes in numbered columns, the floor line joining them, and the move one rung up; brackets mark where the team is, braces where it's heading (on one axis, or on every floor axis for a level move); the axis names sit in a legend, which keeps the view narrow enough in French. Offered with the other views, never imposed.
+- **A clearer ADR**: the considered options are numbered 1 to 3, each lever has its own line, lettered (a) and (b), and the chosen option says it is 1, 2 or 3, so options and levers can't be confused. The note on Goodhart's trap now states the rule it refers to (never turn your level into a score, a leaderboard or a KPI), since an ADR is often read alone, in the team's repo.
+- **The POSTURE says why**: its list of what never to do now opens with *to keep the conversation alive and honest*; a new explainer says why each item (points, rankings, ties to performance reviews, promises of fast progress, targets reported upward) pushes a team to answer what suits it rather than what it lives.
+
 ## [1.6.0] - 2026-12
 
 Lighter to load, same behaviour. The skill is split into a core and files read on demand (progressive disclosure): nothing is added, nothing is rewritten. Same assessment, same level rule, same Snapshot and Waypoint format (v1): a Snapshot saved with 1.5.x loads unchanged.

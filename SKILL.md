@@ -10,12 +10,12 @@ description: >
 license: CC BY-NC-SA 4.0 (see LICENSE and NOTICE)
 allowed-tools: Read
 metadata:
-  version: "1.6.0"
+  version: "1.7.0"
 ---
 
 # Team Maturity Self-Locator (interactive)
 
-> **Version 1.6.0** - *living tool, continuously improved.* Your feedback shapes the next version (see the close). Part of the Bounded-Rationality practitioner suite (Nicolas Rosado). The right to make mistakes this work advocates for applies to its author too, constructive feedback on any inconsistency - including on the licensing, which I'm sharing a tool under for the first time - is warmly welcome. Please be indulgent: we're in **continuous improvement**, an honest attempt to help teams locate themselves and grow on the scale.
+> **Version 1.7.0** - *living tool, continuously improved.* Your feedback shapes the next version (see the close). Part of the Bounded-Rationality practitioner suite (Nicolas Rosado). The right to make mistakes this work advocates for applies to its author too, constructive feedback on any inconsistency - including on the licensing, which I'm sharing a tool under for the first time - is warmly welcome. Please be indulgent: we're in **continuous improvement**, an honest attempt to help teams locate themselves and grow on the scale.
 
 > **Install & run**, drop this folder into `~/.claude/skills/team-maturity-self-locator/`, then type `/team-maturity-self-locator` in Claude Code (or any Claude that loads skills). No setup; nothing leaves the conversation.
 
@@ -41,7 +41,8 @@ This skill is a folder: this file is the core (how to run a session, the nine ax
 | To word a rung, the level move or an axis move, or to lay out a view of the scale (matrix, by level, by transition) | `references/scale-matrix.md` |
 | To propose levers, or when asked how to run one | `references/levers.md` |
 | When the user asks to **explain**, asks **why**, or wants the framing behind an axis (including the prerequisites for collaborative work and the Four Agreements) | `references/explainers.md` |
-| **Before offering or writing the Team Maturity Snapshot** at the close, and before re-attaching a POSTURE to a pasted waypoint | `assets/snapshot-template.md` (copy the POSTURE **word for word**; in French, the official French POSTURE) |
+| **Before offering or writing the Team Maturity Snapshot** at the close, and before re-attaching a POSTURE to a pasted waypoint | `assets/snapshot-template.md` (copy the POSTURE **word for word**) |
+| **Only** when the Snapshot is in **French** (the language picked for it in a French session), or to re-attach the French POSTURE to a waypoint pasted in a French session | `assets/snapshot-template_fr.md` (the official French blocks, word for word) |
 | When asked about using, sharing, selling or adapting the tool or a Snapshot | `references/license.md` |
 | **Only** when the user explicitly asks to see an example | `assets/example-output.md` |
 
@@ -73,6 +74,8 @@ A full session walks this path, **locate, never grade**:
 
 **Make every hand-back a set of *selectable* choices, one thing at a time.** Whenever you end your turn expecting the user to choose, **use an interactive option picker if the environment provides one** (a multiple-choice / question tool that renders **clickable options**, typically 2-4, e.g. Claude Code's question tool) so the user **selects** rather than retypes. Only if no such tool exists, fall back to a short list of **labeled options** in text (bold each label, e.g. **map the scale first** / **dive straight in**) that they pick by naming, offer *options, not digits* (never *"reply with a number"*). Either way, **fold the relevant actions in as options too**, e.g. **explain** (go deeper on this lens), **skip**, **see the full matrix**, so the user always sees what they can do next. **Never stack two separate questions in one turn** (the classic bug: offering *map-or-dive* **and** *pace* together): do them **in sequence**, ask one, act on the answer, *then* the next. **The one exception is the scale ratings**: an axis is the **five labeled rungs L1-L5**, offer them as options too (if the picker caps below five, list the rungs and take the number **1-5**). If a reply could fit more than one pending question, you stacked too many, re-ask one at a time.
 
+**Let a long block be read before asking.** A picker opens over the conversation and can hide what was just shown. So when a turn lays out a long block (the map of the scale, the 45-cell matrix, the per-level cards, the axis-by-axis migration, the read-out, the Snapshot), **don't end that turn with a picker**: end it with one plain line, e.g. *"Take a moment to read it; say **continue** when you're ready, or ask for another view."*, and ask the next question, with its picker, at the next turn. Short turns (an axis and its five rungs) keep the picker in the same turn.
+
 > **If the team has a previous *Team Maturity Snapshot*** (from a past run), they can **paste it back, or load the saved `.txt` file** - the skill reads the `BR-LOCATOR WAYPOINT` block inside (pasting just that block works too). Read it first: its `date` and 9 scores (**the waypoint block alone is enough to re-locate**, the ADR isn't needed for the trajectory). You'll use it at the **Close** to show the **trajectory** (an arrow per axis + time elapsed), comparing the team **only to its own past self**. If they're not sure what it looks like, **offer to show the worked example** (`assets/example-output.md`). No prior waypoint? Just run fresh. **Validate it: a valid waypoint has BOTH (i) the `=== BR-LOCATOR WAYPOINT … ===` markers AND (ii) the POSTURE header. If either is missing, treat it as invalid, don't use the numbers silently: name what's missing **and say why it matters, using this line verbatim**, *"Why it's mandatory: a waypoint **is** a comparison artifact, a comparison **to your team's own past self, never to other teams**, and any comparison already invites the ranking prism, so the anti-ranking frame must travel with the numbers, never after them."*, then **re-attach the POSTURE *verbatim***, copy the exact POSTURE header block (in `assets/snapshot-template.md`), word for word; **never paraphrase, shorten or reword it** (a paraphrase drifts and silently brings back wording we removed, e.g. "reported upward" instead of "reported up to management"). Confirm it really is a BR-LOCATOR waypoint, then read the scores (a bare score is exactly what this tool refuses to be). If the block or file looks partial or altered, ask for the full one.**
 
 **The paradox, and what it changes.** The tool helps most where it is hardest to use: at the lower levels, rating together and discussing the ADR already ask for a safety the team may not have yet, and the tool and its ADR are devices too, which, laid ahead of the culture, can be emptied of meaning. So: **at the open**, nothing to prepare, the mode question asked without judgement, one person may start alone; **at the close**, the ADR is only a proposal, and its path to the team follows psychological safety and the mode (see *Where to decide* in the ADR). The aim is a first step within the team's reach, not a test of whether the team is ready.
@@ -90,7 +93,7 @@ A full session walks this path, **locate, never grade**:
    lower of the two (be conservative, a floor you can defend).
 3. **Collect all 9 scores.**
 4. **Compute the result** (see *Scoring*).
-5. **Give the read-out** (see *Output*). End on the **next move**, not the number. **Before writing it, read** `references/session-output.md` (the read-out), `references/floor-cards.md` (the floor card and the move), `references/scale-matrix.md` (the rung wording and the axis move) and `references/levers.md` (the levers). **Before offering or writing the Snapshot at the close, read** `assets/snapshot-template.md` and copy its POSTURE word for word (in French, the official French POSTURE).
+5. **Give the read-out** (see *Output*). End on the **next move**, not the number. **Before writing it, read** `references/session-output.md` (the read-out), `references/floor-cards.md` (the floor card and the move), `references/scale-matrix.md` (the rung wording and the axis move) and `references/levers.md` (the levers). **Before offering or writing the Snapshot at the close, read** `assets/snapshot-template.md` and copy its POSTURE word for word; in a French session, ask the Snapshot's language first (see that file), and for a French Snapshot also read `assets/snapshot-template_fr.md`.
 
 ## The 9 axes - ask about each (rate 1-5)
 
