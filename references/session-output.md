@@ -20,7 +20,7 @@
 ```
   The full 9-axis **radar / heatmap** lives in the *self-locator* / *scale* PDF (https://nicolasrosado.github.io/aiagents-montreal/research/bounded-rationality/), point there for the visual.
 - **The read-out is a long block** (see *Let a long block be read before asking* in SKILL.md): end it with the plain *continue* line only; offer these next steps with the picker at the next turn.
-- **Offer the same position two other ways** at the close (a lambda user won't know they're there); say e.g. *"want to see the same read by axis × level, or by transition?"*, then render it inline with **their own numbers**, using these embedded templates (shown with a floor at L2):
+- **Offer the same position other ways** at the close (a lambda user won't know they're there); say e.g. *"want to see the same read by axis × level, by transition, or as a level-and-rungs zoom?"*, then render it inline with **their own numbers**, using these embedded templates (shown with a floor at L2):
 
 *By axis × level*, the nine-lens grid, each axis's rung bracketed `[n]`, the floor(s) marked `◄`:
 ```
@@ -57,6 +57,28 @@ Then the **axis move** of a floor axis, rung by rung (here Feedback, the engine;
  L1 → L2   feared/suppressed → trapped
    ↓ overwhelming (▼ risk)
 ```
+*Level and rungs (zoom)* / *Niveau et barreaux (zoom)*, a fourth view, **on request only** (offer it among the other views, never impose it): the team's **level** on the left, its **rung on each of the 9 axes** in columns, the **floor** line joining them, the **move** one rung up. Shown with Squad Aurora's scores (3·4·3·3·2·3·2·4·2, floor L2, move on axis 7):
+```
+   ↑ augmenting (▲ opportunity)
+                                      1   2   3   4   5   6  {7}  8   9
+ L5  Resilient learning organization  ·   ·   ·   ·   ·   ·   ·   ·   ·
+ L4  Pooling (sociable)               ·   ●   ·   ·   ·   ·   ·   ●   ·
+ L3  Communicating but siloed         ●   ·   ●   ●   ·   ●  {○}  ·   ·  ← next rung
+[L2] Solo amplification (fragmented)  ────────────────●───────●───────●  ◄ floor · ● you are here
+ L1  Fear / toxic                     ·   ·   ·   ·   ·   ·   ·   ·   ·
+   ↓ overwhelming (▼ risk)
+
+   Legend:
+     1 Three bounds              4 Flow                      7 Shared mental model
+     2 Psychological safety      5 Team cognitive load       8 Culture (Westrum)
+     3 Mental health             6 Brown-out / burn-out      9 Feedback
+
+     [L2]  your level
+     ●     your rung, on each axis
+     ──    the floor: the lowest rung sets the level
+     {○}   the move: the next rung on axis {7}, Shared mental model
+```
+**How to draw it with the team's own numbers** (keep the columns aligned, it is the whole point of the view): one row per level, **L5 at the top**, the team's level bracketed `[Lx]`; one column per axis, numbered **1-9** in the scale's order (names in the legend, never in the columns: it keeps the view narrow enough in French too); in each column, **●** on the team's rung, **·** elsewhere; on the team's level row, replace the dots by **─** (the floor line, through the floor axes' ●), then `◄ floor · ● you are here`; the **move**: **`{○}`** one row above the floor, in the column of the axis the move is proposed on, that column's number in braces **`{n}`** in the header, and `← next rung` at the end of that row (**braces = where you're heading, brackets = where you are**, never mix them); if the team is at **L5**, no `{○}` and no `← next rung`. Close with the **Legend**: the 9 axes in three columns, then one line per symbol, **the move last**, naming its axis in full. **In French**, the same view with these labels: `↑ augmenter (▲ opportunité)` / `↓ submerger (▼ risque)`; levels `Peur / toxique`, `Amplification solo (fragmentée)`, `Communiquant mais en silos`, `Mise en commun (sociable)`, `Organisation apprenante et résiliente`; `← prochain barreau`, `◄ plancher · ● vous êtes ici`; `Légende :`; axes `1 Trois bornes`, `2 Sécurité psychologique`, `3 Santé mentale`, `4 Flow`, `5 Charge cognitive`, `6 Brown-out / burn-out`, `7 Modèle mental partagé`, `8 Culture (Westrum)`, `9 Feedback`; symbols `[L2]  votre niveau`, `●     votre barreau, sur chaque axe`, `──    le plancher : le barreau le plus bas fixe le niveau`, `{○}   le geste : le prochain barreau sur l'axe {n}, <nom de l'axe>`.
 - **The AI tell**, *gloss it whenever you use the term*: a **"tell"** in the poker sense, an *involuntary sign that gives away your hand*; here, a signal that reveals whether AI will **help or hurt**. Because **AI amplifies whatever already exists**, three axes weigh most: **Three bounds** (*information, cognition, time*, Simon), **Feedback**, and **Psychological safety**, **always name them with that gloss in the read-out**, never bare. If any of the three sits at **L1-L2**, warn that **AI will amplify the dysfunction (the existing gap) first**, deeper information loss (weak bounds), faster broken loops (weak feedback), or an inability to challenge the AI's output (weak safety), so raise them *before* adding more AI. **Keep it modal, a *potential* to watch, not a fixed or alarming verdict.** And if a tell-axis is your **floor but not at L1-L2**, state it plainly and calmly (neutral tone, no reassurance-by-negation, avoid phrasings like *"not in the danger zone"* or *"no alarm"*): note that it's the floor *and* one of the three that weigh most on the **AI risk**, so it's the **highest-leverage lift**, treat it first. (When you flag *"this is one of the three AI-tells,"* explain in one line that the named axis is one of the three that weigh most on the **AI risk**, the ones to treat first.)
 - **Your next move** = the migration lever for the **floor** level (below), **one move, not ten**, plus **why it's worth it** (the card's *why*). Frame it as a **team experiment** (try a few weeks → a retro decides keep / adjust / drop).
 - **A personal complement (offer lightly at the close, especially where mental health / isolation shows up):** beyond the team move, you *may* invite the person to reconnect through a **craft community, meetup or dojo**, a *third place* (Oldenburg), deliberate friction against the **isolation trap**, like the meetups this work grew from (the *third-place* remedy below). Personal and optional, **never imposed**; it favours the human connection AI quietly erodes.
